@@ -1,0 +1,89 @@
+#together-weekend .tw-searchable-select-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+#together-weekend .tw-searchable-select-control {
+  position: relative;
+  min-width: 0;
+}
+#together-weekend .tw-searchable-select-control > [data-searchable-select-input] {
+  width: 100%;
+  min-width: 0;
+  padding-inline-end: 30px;
+}
+#together-weekend .tw-searchable-select-arrow {
+  position: absolute;
+  inset-inline-end: 12px;
+  top: calc(50% - 4px);
+  width: 7px;
+  height: 7px;
+  border-bottom: 1.5px solid var(--tw-muted);
+  border-right: 1.5px solid var(--tw-muted);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+#together-weekend .tw-searchable-select-control > [aria-expanded="true"] + .tw-searchable-select-arrow {
+  transform: rotate(225deg);
+}
+#together-weekend .tw-searchable-select-popup {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 15;
+  max-height: 248px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--tw-line);
+  border-radius: 9px;
+  background: var(--tw-surface);
+  color: var(--tw-text);
+  box-shadow: 0 8px 24px light-dark(#243a3126, #0006);
+  font-size: 13px;
+}
+#together-weekend .tw-searchable-select-popup.opens-up {
+  top: auto;
+  bottom: calc(100% + 4px);
+}
+#together-weekend #tw-editor .tw-searchable-select-popup {
+  position: fixed;
+  right: auto;
+}
+#together-weekend [data-searchable-select-list] {
+  margin: 0;
+  padding: 3px;
+  list-style: none;
+}
+#together-weekend [data-searchable-select-list]:empty {
+  display: none;
+}
+#together-weekend [data-searchable-select-option] {
+  display: flex;
+  align-items: center;
+  min-height: 33px;
+  padding: 6px 9px;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+#together-weekend [data-searchable-select-option].is-highlighted,
+#together-weekend [data-searchable-select-option]:hover {
+  background: var(--tw-tint);
+  color: var(--tw-main);
+}
+#together-weekend [data-searchable-select-option][aria-selected="true"] {
+  font-weight: 600;
+}
+#together-weekend [data-searchable-select-empty] {
+  margin: 0;
+  padding: 9px 12px;
+  color: var(--tw-muted);
+  font-size: 12px;
+}
+@media (pointer: coarse) {
+  #together-weekend [data-searchable-select-option] {
+    min-height: 44px;
+  }
+}

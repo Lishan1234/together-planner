@@ -1,0 +1,46 @@
+{
+  "pages": [
+    "pages/week/index",
+    "pages/wishes/index",
+    "pages/memories/index",
+    "pages/binding/index",
+    "pages/releases/index",
+    "pages/activity/index",
+    "pages/requirements/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "一起安排",
+    "navigationBarBackgroundColor": "#f7f8f4",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f7f8f4"
+  },
+  "tabBar": {
+    "color": "#758178",
+    "selectedColor": "#315f4b",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/week/index",
+        "text": "这一周",
+        "iconPath": "assets/tabs/week.png",
+        "selectedIconPath": "assets/tabs/week-active.png"
+      },
+      {
+        "pagePath": "pages/wishes/index",
+        "text": "愿望",
+        "iconPath": "assets/tabs/wishes.png",
+        "selectedIconPath": "assets/tabs/wishes-active.png"
+      },
+      {
+        "pagePath": "pages/memories/index",
+        "text": "记事",
+        "iconPath": "assets/tabs/memories.png",
+        "selectedIconPath": "assets/tabs/memories-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

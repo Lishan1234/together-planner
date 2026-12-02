@@ -1,0 +1,182 @@
+#together-weekend .tw-is-fitness .tw-side{display:none}
+#together-weekend .tw-is-fitness .tw-shell{grid-template-columns:minmax(0,1fr)}
+#together-weekend .tw-is-fitness .tw-main{padding:28px 32px}
+#together-weekend .tw-is-fitness .tw-footer{justify-content:flex-end}
+#together-weekend .tw-fitness{max-width:1120px;margin:0 auto}
+#together-weekend .tw-fitness-tabs{display:flex;flex-direction:row;gap:clamp(12px,4vw,25px);border-bottom:1px solid var(--tw-line);margin:0 0 27px}
+#together-weekend .tw-fitness-tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:2px 0 12px;min-height:36px;font-size:13px;color:var(--tw-muted);white-space:nowrap}
+#together-weekend .tw-fitness-tabs button[aria-pressed="true"]{color:var(--tw-main);border-bottom-color:var(--tw-main);font-weight:500}
+#together-weekend .tw-fitness-heading{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:24px}
+#together-weekend .tw-fitness-heading h2{margin:0;font-size:28px}
+#together-weekend .tw-fitness-owner{flex-shrink:0}
+#together-weekend .tw-fitness-owner button{min-height:34px;min-width:61px}
+#together-weekend .tw-fitness-datebar,#together-weekend .tw-fitness-toolbar{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+#together-weekend .tw-fitness-date-controls{display:flex;gap:8px;align-items:flex-end}
+#together-weekend .tw-fitness-search,#together-weekend .tw-fitness-filter{display:grid;gap:5px;min-width:0}
+#together-weekend .tw-fitness-date-field{width:158px;min-width:0;min-height:36px;font-size:13px;padding:6px 9px;background:var(--tw-surface)}
+#together-weekend .tw-fitness-date-controls>.tw-button{min-width:36px}
+#together-weekend .tw-fitness-day-place{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 15px;margin:0 0 18px;border:1px solid var(--tw-line);border-radius:10px;background:var(--tw-surface);min-width:0}
+#together-weekend .tw-fitness-day-place>div{display:grid;gap:4px;min-width:0}
+#together-weekend #tw-fitness-day-location,#together-weekend #tw-workout-day-location{font-size:13px;font-weight:400;line-height:1.6;overflow-wrap:anywhere;color:var(--tw-text)}
+#together-weekend .tw-fitness-day-place p{font-size:11px;line-height:1.7;color:var(--tw-muted);margin:0}
+#together-weekend .tw-fitness-day-place>.tw-button{flex-shrink:0;font-size:11px}
+#together-weekend .tw-workout-day-field{display:grid;gap:4px;padding:10px 11px;border:1px solid var(--tw-line);border-radius:8px;background:var(--tw-tint);min-width:0}
+#together-weekend .tw-workout-day-date{font-size:12px;color:var(--tw-muted);margin:0}
+#together-weekend .tw-workout-plan{padding:16px 18px;margin-bottom:18px;border:1px solid var(--tw-line);border-radius:13px;background:var(--tw-surface);min-width:0}
+#together-weekend .tw-workout-plan-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#together-weekend .tw-workout-plan-heading>div{min-width:0}
+#together-weekend .tw-workout-plan-picker{display:grid;grid-template-columns:minmax(0,275px) max-content;align-items:end;gap:6px 10px;margin-top:12px}
+#together-weekend .tw-workout-plan-picker select{min-height:36px;padding:6px 9px;font-size:13px}
+#together-weekend .tw-workout-plan-picker p{grid-column:1/-1;margin:0;font-size:12px}
+#together-weekend .tw-workout-plan .tw-workout-plan-drag-help{margin-top:12px}
+#together-weekend .tw-workout-plan-list{list-style:decimal;margin:12px 0 0;padding:0 0 0 22px}
+#together-weekend .tw-workout-plan-row{padding:9px 0 9px 2px;border-top:1px solid var(--tw-line)}
+#together-weekend .tw-workout-plan-row:last-child{padding-bottom:0}
+#together-weekend .tw-workout-plan-row::marker{color:var(--tw-muted);font-size:12px;font-variant-numeric:tabular-nums}
+#together-weekend .tw-workout-plan-row-body{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
+#together-weekend .tw-workout-plan-row-main,#together-weekend .tw-workout-template-row-main{display:flex;align-items:center;gap:8px;min-width:0}
+#together-weekend .tw-workout-plan-exercise{display:flex;align-items:baseline;gap:2px 10px;flex-wrap:wrap;min-width:0}
+#together-weekend .tw-workout-plan-exercise h4,#together-weekend .tw-workout-planned-value{overflow-wrap:anywhere}
+#together-weekend .tw-workout-target{color:var(--tw-main);font-size:12px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#together-weekend .tw-workout-plan-row-actions,#together-weekend .tw-workout-template-actions{display:flex;align-items:center;gap:5px;flex-wrap:wrap;flex-shrink:0;max-width:100%}
+#together-weekend .tw-workout-plan-row-actions .tw-button,#together-weekend .tw-workout-template-actions .tw-button{padding:5px 8px;min-height:34px;font-size:12px}
+#together-weekend .tw-workout-drag-handle{flex:0 0 auto;display:inline-grid;place-items:center;min-width:34px;min-height:34px;padding:0;color:var(--tw-muted);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+#together-weekend .tw-workout-drag-handle>span{width:3px;height:3px;border-radius:50%;background:currentColor;box-shadow:6px 0,0 6px,6px 6px,0 12px,6px 12px;transform:translate(-3px,-6px);pointer-events:none}
+#together-weekend .tw-workout-drag-handle:disabled{cursor:default}
+#together-weekend .tw-workout-drag-handle:enabled:active,#together-weekend .is-workout-dragging .tw-workout-drag-handle{cursor:grabbing;background:var(--tw-soft);color:var(--tw-main)}
+#together-weekend .is-workout-dragging{background:var(--tw-tint);user-select:none}
+#together-weekend .is-workout-drop-before{box-shadow:inset 0 2px var(--tw-main)}
+#together-weekend .is-workout-drop-after{box-shadow:inset 0 -2px var(--tw-main)}
+#together-weekend .tw-workout-template ol{margin:0;padding-left:20px;color:var(--tw-muted);font-size:13px;overflow-wrap:anywhere}
+#together-weekend .tw-workout-template ol li+li{margin-top:3px}
+#together-weekend .tw-workout-template .tw-workout-target{display:inline-block;margin-inline-start:8px}
+#together-weekend .tw-workout-template-rows{display:grid;gap:10px}
+#together-weekend .tw-workout-template-row{display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:end;gap:8px;padding-bottom:10px;border-bottom:1px solid var(--tw-line)}
+#together-weekend .tw-workout-template-row-main{align-items:flex-end}
+#together-weekend .tw-workout-template-row-main .tw-field{flex:1}
+#together-weekend .tw-workout-template-actions{grid-column:2;grid-row:1}
+#together-weekend .tw-workout-template-targets{grid-column:1/-1;display:grid;gap:8px;margin-inline-start:42px}
+#together-weekend .tw-workout-template-targets>.tw-field{width:min(100%,100px)}
+#together-weekend .tw-workout-template-targets input{width:100%;min-width:0}
+#together-weekend .tw-workout-template-reps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(66px,100%),1fr));gap:8px}
+#together-weekend .tw-workout-template-reps[hidden]{display:none}
+#together-weekend .tw-workout-current-exercise{font-size:13px;overflow-wrap:anywhere;margin:0}
+#together-weekend .tw-workout-current-exercise strong,#together-weekend .tw-workout-planned-value{font-size:14px;font-weight:500;color:var(--tw-text)}
+#together-weekend .tw-fitness-search{flex:1;max-width:330px}
+#together-weekend .tw-fitness-search input,#together-weekend .tw-fitness-filter select{min-height:38px;font-size:13px;background:var(--tw-surface)}
+#together-weekend .tw-fitness-filter{width:300px;max-width:100%}
+#together-weekend .tw-fitness-history-filters{display:flex;gap:12px;flex:1;min-width:0;max-width:620px}
+#together-weekend .tw-fitness-history-filters .tw-fitness-filter{width:auto;flex:1;min-width:0}
+#together-weekend .tw-fitness-history-filters .tw-fitness-location-filter{max-width:240px}
+#together-weekend .tw-fitness-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-bottom:22px}
+#together-weekend .tw-fitness-summary>div{display:grid;gap:6px;padding:14px 16px;border:1px solid var(--tw-line);border-radius:11px;background:var(--tw-surface);min-width:0}
+#together-weekend .tw-fitness-summary>div>span{font-size:11px;color:var(--tw-muted)}
+#together-weekend .tw-fitness-summary strong{font-size:20px;line-height:1.3;letter-spacing:0;font-weight:400;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#together-weekend .tw-fitness-summary small{font-size:12px;font-weight:400;letter-spacing:0;color:var(--tw-muted)}
+#together-weekend .tw-fitness-panel{background:var(--tw-surface);border:1px solid var(--tw-line);border-radius:13px;padding:0 20px;min-width:0}
+#together-weekend .tw-fitness-record{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--tw-line);min-width:0}
+#together-weekend .tw-fitness-record:last-child{border-bottom:0}
+#together-weekend .tw-fitness-record-main{min-width:0;flex:1}
+#together-weekend .tw-fitness-record h4{font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+#together-weekend .tw-fitness-location{display:block;font-size:11px;font-weight:400;color:var(--tw-muted);line-height:1.6;overflow-wrap:anywhere;margin-top:4px}
+#together-weekend .tw-fitness-last .tw-fitness-location,#together-weekend .tw-fitness-form-preview .tw-fitness-location{margin-top:0}
+#together-weekend .tw-fitness-performance{margin:8px 0;max-width:360px}
+#together-weekend .tw-fitness-set-detail{width:100%;max-width:360px;min-width:0;color:var(--tw-text)}
+#together-weekend .tw-fitness-set-count{display:block;font-size:11px;line-height:1.5;font-weight:400;color:var(--tw-muted);margin-bottom:5px}
+#together-weekend .tw-fitness-sets-table{width:100%;border-collapse:collapse;table-layout:fixed;font-weight:400;font-variant-numeric:tabular-nums;line-height:1.4}
+#together-weekend .tw-fitness-sets-table th{font-size:10px;font-weight:400;color:var(--tw-muted);padding:3px 7px 5px;border-bottom:1px solid var(--tw-line);text-align:right}
+#together-weekend .tw-fitness-sets-table th span{font-size:9px}
+#together-weekend .tw-fitness-sets-table td{padding:4px 7px;font-size:13px;font-weight:400;text-align:right;border-bottom:1px solid var(--tw-line)}
+#together-weekend .tw-fitness-sets-table th:first-child,#together-weekend .tw-fitness-sets-table td:first-child{width:34px;text-align:left;padding-left:0;color:var(--tw-muted);font-size:11px}
+#together-weekend .tw-fitness-sets-table th:last-child,#together-weekend .tw-fitness-sets-table td:last-child{padding-right:0}
+#together-weekend .tw-fitness-sets-table tbody tr:last-child td{border-bottom:0}
+#together-weekend .tw-fitness-no-record{font-size:13px;font-weight:400;color:var(--tw-muted)}
+#together-weekend .tw-fitness-compare{font-size:11px;line-height:1.8;color:var(--tw-muted);margin:5px 0 0;overflow-wrap:anywhere}
+#together-weekend .tw-fitness-compare>span{white-space:nowrap}
+#together-weekend .tw-fitness-note{font-size:11px;line-height:1.8;color:var(--tw-muted);white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 0}
+#together-weekend .tw-fitness-historical{display:block;margin-top:5px;font-size:10px;color:var(--tw-muted)}
+#together-weekend .tw-fitness-record-side{display:flex;flex-direction:column;align-items:flex-end;gap:12px;flex-shrink:0}
+#together-weekend .tw-fitness-volume{font-size:15px;font-variant-numeric:tabular-nums;color:var(--tw-main)}
+#together-weekend .tw-fitness-volume small{font-size:10px;color:var(--tw-muted)}
+#together-weekend .tw-fitness-actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap}
+#together-weekend .tw-fitness-actions .tw-button{padding:0;min-height:28px;font-size:11px}
+#together-weekend .tw-fitness-footnote{font-size:11px;line-height:1.8;color:var(--tw-muted);margin:13px 0 0;overflow-wrap:anywhere}
+#together-weekend .tw-fitness-empty{min-height:245px;padding:30px 18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#together-weekend .tw-fitness-empty-symbol{width:39px;height:39px;display:grid;place-items:center;color:var(--tw-main);background:var(--tw-tint);border:1px solid var(--tw-line);border-radius:12px;font-size:22px;margin-bottom:16px}
+#together-weekend .tw-fitness-empty h4{font-size:14px}
+#together-weekend .tw-fitness-empty p{font-size:12px;line-height:1.8;color:var(--tw-muted);margin:10px 0 20px;max-width:340px}
+#together-weekend .tw-fitness-exercises{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#together-weekend .tw-fitness-exercise-card{border:1px solid var(--tw-line);background:var(--tw-surface);border-radius:13px;padding:21px;min-width:0;display:flex;flex-direction:column}
+#together-weekend .tw-fitness-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+#together-weekend .tw-fitness-card-top h3{font-size:16px;line-height:1.6;overflow-wrap:anywhere;min-width:0}
+#together-weekend .tw-fitness-card-top .tw-fitness-actions{gap:10px;flex-shrink:0}
+#together-weekend .tw-fitness-card-top .tw-button{font-size:10px}
+#together-weekend .tw-fitness-last{display:grid;gap:9px;margin-top:24px}
+#together-weekend .tw-fitness-last-performance{min-width:0}
+#together-weekend .tw-fitness-card-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--tw-line);padding-top:16px;margin-top:21px}
+#together-weekend .tw-fitness-card-bottom .tw-button{font-size:11px}
+#together-weekend .tw-fitness-history-summary{display:grid;grid-template-columns:1.4fr 1fr;background:var(--tw-tint);border:1px solid var(--tw-line);border-radius:13px;padding:22px;margin-top:20px;margin-bottom:26px;gap:20px}
+#together-weekend .tw-fitness-history-summary .tw-fitness-last{margin-top:0}
+#together-weekend .tw-fitness-peak{display:grid;align-content:start;gap:9px;padding-left:25px;border-left:1px solid var(--tw-line)}
+#together-weekend .tw-fitness-peak strong{font-size:20px;font-weight:400;color:var(--tw-main);font-variant-numeric:tabular-nums}
+#together-weekend .tw-fitness-peak small{font-size:12px;font-weight:400}
+#together-weekend .tw-fitness-day-heading{font-size:12px;color:var(--tw-muted);margin:24px 0 0;font-weight:400}
+#together-weekend .tw-fitness-history-list>.tw-fitness-record{padding:15px 0}
+#together-weekend .tw-fitness-history-list>.tw-fitness-empty{background:var(--tw-surface);border:1px dashed var(--tw-line);border-radius:13px}
+#together-weekend .tw-fitness-sports{margin-bottom:18px}
+#together-weekend .tw-fitness-sports>h3{margin-bottom:8px;font-size:14px}
+#together-weekend .tw-calendar-sport-list{margin:0;list-style:none}
+#together-weekend .tw-fitness-panel.tw-calendar-sport-empty{margin:0;padding-block:12px;color:var(--tw-muted);font-size:12px}
+#together-weekend .tw-calendar-sport-row{display:grid;grid-template-columns:minmax(130px,1fr) minmax(0,2fr);gap:12px 24px;padding:16px 0}
+#together-weekend .tw-calendar-sport-row+.tw-calendar-sport-row{border-top:1px solid var(--tw-line)}
+#together-weekend .tw-calendar-sport-row h4{font-size:15px;overflow-wrap:anywhere}
+#together-weekend .tw-calendar-sport-row p.tw-label{margin:0 0 5px}
+#together-weekend .tw-calendar-sport-detail{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 12px;min-width:0}
+#together-weekend .tw-calendar-sport-kind{font-size:13px;font-weight:500}
+#together-weekend .tw-calendar-sport-status{padding:2px 8px;border:1px solid var(--tw-line);border-radius:12px;background:var(--tw-surface);color:var(--tw-muted);font-size:11px;line-height:1.5}
+#together-weekend .tw-calendar-sport-status[data-calendar-sport-status="recorded"]{background:var(--tw-tint);color:var(--tw-main)}
+#together-weekend .tw-calendar-sport-metrics{display:flex;flex:1 0 100%;flex-wrap:wrap;gap:6px 16px;margin:0;font-size:12px;font-variant-numeric:tabular-nums}
+#together-weekend .tw-calendar-sport-metrics>div{display:flex;gap:5px}
+#together-weekend .tw-calendar-sport-metrics dt{color:var(--tw-muted)}
+#together-weekend .tw-calendar-sport-metrics dd{margin:0;color:var(--tw-text)}
+#together-weekend .tw-calendar-sport-detail .tw-fitness-note{flex:1 0 100%;margin:0}
+#together-weekend .tw-calendar-sport-actions{display:flex;flex:1 0 100%;gap:5px 10px;flex-wrap:wrap}
+#together-weekend .tw-calendar-sport-actions .tw-button{min-height:32px;padding:4px 7px;font-size:11px}
+#together-weekend .tw-calendar-sport-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:12px}
+#together-weekend .tw-calendar-sport-fields input{width:100%;min-width:0}
+@media(max-width:520px){#together-weekend .tw-calendar-sport-row{grid-template-columns:1fr}}
+@media(pointer:coarse){#together-weekend .tw-calendar-sport-actions .tw-button{min-height:44px}}
+#together-weekend .tw-workout-section-label{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 8px;font-size:12px;color:var(--tw-muted);margin-top:2px}
+#together-weekend .tw-workout-sets-heading{display:grid;grid-template-columns:26px minmax(0,1.15fr) minmax(0,1fr) 30px;gap:8px;font-size:10px;color:var(--tw-muted);margin-bottom:-8px}
+#together-weekend .tw-workout-sets{display:grid;gap:0;min-width:0}
+#together-weekend .tw-workout-set-row{display:grid;grid-template-columns:26px minmax(0,1.15fr) minmax(0,1fr) 30px;gap:8px;align-items:center;padding:5px 0;border-bottom:1px solid var(--tw-line);min-width:0}
+#together-weekend .tw-workout-set-number{white-space:nowrap;font-size:11px;color:var(--tw-muted);font-variant-numeric:tabular-nums}
+#together-weekend .tw-workout-set-row .tw-field{gap:0}
+#together-weekend .tw-workout-field-label,#together-weekend .tw-workout-drag-accessibility{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+#together-weekend .tw-editor .tw-workout-set-row input{width:100%;min-width:0;min-height:34px;padding:6px 8px;font-size:14px;font-weight:400;font-variant-numeric:tabular-nums}
+#together-weekend .tw-workout-set-row>.tw-button{padding:0;font-size:10px;min-height:34px}
+#together-weekend .tw-workout-add-set{font-size:12px;min-height:35px;border-style:dashed}
+#together-weekend .tw-fitness-form-preview{display:grid;gap:5px;background:var(--tw-tint);padding:11px;border-radius:8px;font-size:11px;line-height:1.7;color:var(--tw-muted)}
+#together-weekend .tw-fitness-form-preview strong{color:var(--tw-main);font-size:13px;font-weight:500;font-variant-numeric:tabular-nums}
+#together-weekend .tw-fitness-form-preview p{margin:3px 0 0;font-size:11px}
+#together-weekend .tw-fitness-form-help{font-size:11px;line-height:1.7;color:var(--tw-muted);margin:0}
+#together-weekend .tw-fitness-exercise-picker .tw-searchable-select-label .tw-button{font-size:11px;min-height:25px;padding:0;color:var(--tw-main)}
+#together-weekend .tw-fitness-history-filters .tw-searchable-select-label{font-size:11px;color:var(--tw-muted)}
+#together-weekend .tw-fitness-history-filters [data-searchable-select-input]{min-height:38px;font-size:13px;background:var(--tw-surface)}
+#together-weekend .tw-fitness button:focus-visible{outline:2px solid var(--tw-main);outline-offset:3px}
+@media(max-width:950px){#together-weekend .tw-fitness-exercises{grid-template-columns:repeat(2,minmax(0,1fr))}#together-weekend .tw-is-fitness .tw-main{padding:24px}}
+@media(max-width:650px){#together-weekend .tw-fitness-record{align-items:flex-start;gap:12px}#together-weekend .tw-fitness-record-side{align-items:flex-end;max-width:125px}#together-weekend .tw-fitness-record-side .tw-fitness-actions{justify-content:flex-end;gap:3px 12px}#together-weekend .tw-fitness-volume{font-size:12px}#together-weekend .tw-fitness-volume small{display:block;text-align:right}#together-weekend .tw-fitness-exercises{grid-template-columns:1fr}#together-weekend .tw-fitness-summary>div{padding:13px 12px}#together-weekend .tw-fitness-summary strong{font-size:19px}}
+@media(max-width:520px){#together-weekend .tw-is-fitness .tw-main{padding:22px 14px}#together-weekend .tw-fitness-heading{align-items:flex-start;margin-bottom:20px;gap:10px}#together-weekend .tw-fitness-heading h2{font-size:24px}#together-weekend .tw-fitness-owner button{min-width:43px;padding:6px 8px}#together-weekend .tw-fitness-datebar{gap:16px}#together-weekend .tw-fitness-date-controls{gap:5px}#together-weekend .tw-fitness-date-field{width:140px}#together-weekend .tw-fitness-summary{gap:8px}#together-weekend .tw-fitness-summary>div{padding:12px 10px}#together-weekend .tw-fitness-summary strong{font-size:18px}#together-weekend .tw-fitness-summary small{font-size:10px}#together-weekend .tw-fitness-panel{padding:0 13px}#together-weekend .tw-fitness-record{gap:8px}#together-weekend .tw-fitness-record h4{font-size:13px}#together-weekend .tw-fitness-record-side{max-width:95px}#together-weekend .tw-fitness-record-side .tw-fitness-actions{gap:2px 8px}#together-weekend .tw-fitness-actions .tw-button{font-size:10px}#together-weekend .tw-fitness-history-summary{padding:17px;gap:14px;grid-template-columns:1fr}#together-weekend .tw-fitness-peak{padding:14px 0 0;border-left:0;border-top:1px solid var(--tw-line);grid-template-columns:1fr auto;align-items:center}#together-weekend .tw-fitness-peak>span:last-child{grid-column:1/-1}#together-weekend .tw-fitness-peak strong{font-size:20px}#together-weekend .tw-fitness-toolbar .tw-primary{font-size:12px;padding:8px 10px}#together-weekend .tw-fitness-filter{width:215px}#together-weekend .tw-fitness-search{max-width:205px}}
+
+@media(pointer:coarse){#together-weekend .tw-editor .tw-workout-set-row input{font-size:16px;min-height:44px}#together-weekend .tw-workout-set-row>.tw-button{min-height:44px}}
+@media(max-width:520px){#together-weekend .tw-fitness-history-filters{flex-basis:100%;max-width:none;gap:10px}#together-weekend .tw-fitness-history-filters .tw-fitness-filter{width:0}#together-weekend .tw-fitness-history-filters .tw-fitness-location-filter{max-width:none}}
+@media(max-width:520px){
+  #together-weekend .tw-workout-plan{padding:14px 12px}
+  #together-weekend .tw-workout-plan-row-body{flex-wrap:wrap;gap:5px 10px}
+}
+@media(pointer:coarse){
+  #together-weekend .tw-workout-plan-picker select{font-size:16px;min-height:44px}
+  #together-weekend .tw-workout-plan-picker .tw-button,#together-weekend .tw-workout-plan-row-actions .tw-button,#together-weekend .tw-workout-template-actions .tw-button{min-height:44px}
+  #together-weekend .tw-workout-drag-handle{min-width:44px;min-height:44px}
+  #together-weekend .tw-workout-template-targets{margin-inline-start:52px}
+}

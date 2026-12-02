@@ -1,0 +1,14 @@
+<view class="page">
+ <view class="eyebrow">{{mode === 'history' ? '一个愿望的来龙去脉' : '两个人的空间'}}</view><view class="heading">{{title}}</view>
+ <view wx:if="{{status === 'loading'}}" class="loading">正在读取记录…</view>
+ <view wx:if="{{error}}" class="error">{{error}}<button class="quiet" bindtap="retry">刷新重试</button></view>
+ <view wx:if="{{localError}}" class="error">{{localError}}</view>
+ <view wx:if="{{pendingSave}}" class="error">上次保存还需核对。<button disabled="{{busy}}" bindtap="retryPending">核对上次保存</button></view>
+ <block wx:if="{{status === 'ready'}}">
+  <view wx:if="{{mode === 'history'}}" class="wish-intro"><view class="card-title">{{wish.title}}</view><view class="caption">{{wish.creator}} 创建{{wish.deleted ? ' · 已从愿望列表移除' : ''}}</view><view wx:if="{{wish.note}}" class="card-note">{{wish.note}}</view><view class="section-title">历史操作</view><view wx:if="{{incomplete}}" class="caption">早期记录未保存全部操作，缺失的时间或操作者会明确标注。</view></view>
+  <view wx:else class="feed-intro"><view class="caption">对方成功保存的操作会显示在这里。</view><button class="quiet" disabled="{{busy || pendingSave || !unread}}" bindtap="markRead">全部标为已读{{unread ? ' · ' + unread : ''}}</button></view>
+  <view wx:if="{{!logs.length}}" class="empty">暂时没有操作动态。</view>
+  <view wx:for="{{logs}}" wx:key="id" class="activity-row {{item.unread ? 'unread' : ''}}"><view><text class="person">{{item.person}}</text> {{item.label}}</view><view class="activity-title">{{item.title}}</view><view wx:if="{{item.previousTitle}}" class="caption">原名称：{{item.previousTitle}}</view><view wx:if="{{item.slotText}}" class="caption">{{item.slotText}}</view><view wx:if="{{item.previousSlotText}}" class="caption">原时间：{{item.previousSlotText}}</view><view class="caption activity-time">{{item.timeText}}{{item.legacy ? ' · 历史记录' : ''}}</view><button wx:if="{{mode === 'notifications' && item.wishId}}" class="quiet" data-id="{{item.wishId}}" bindtap="openWish">查看愿望与历史 →</button></view>
+  <button wx:if="{{hasMore}}" class="quiet" bindtap="more">查看更早记录</button>
+ </block>
+</view>

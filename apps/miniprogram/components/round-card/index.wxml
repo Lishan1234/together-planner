@@ -1,0 +1,18 @@
+<view class="round-card {{item.proposal ? 'candidate' : ''}}">
+  <view class="row"><text class="round-title">{{item.title}}</text><text class="round-duration">{{item.duration}} 小时</text></view>
+  <view class="round-status {{item.proposal ? 'amber' : item.kind === 'ready' ? 'ready' : ''}}">{{item.status}}</view>
+
+  <view wx:if="{{item.proposal}}" class="slot"><text class="slot-label">候选时间</text><text>{{item.proposalLabel}}</text></view>
+  <view wx:if="{{item.confirmed && !item.proposal}}" class="previous">{{item.proposal ? '原约定继续有效' : '双方已确认'}} · {{item.confirmedLabel}}</view>
+  <view class="actions" wx:if="{{item.canRespond}}">
+    <button wx:if="{{item.intentValue !== 'yes'}}" class="primary" disabled="{{busy}}" data-action="respond" data-roundid="{{item.id}}" data-value="yes" bindtap="act">想一起做</button>
+    <button wx:if="{{item.intentValue !== 'talk'}}" disabled="{{busy}}" data-action="respond" data-roundid="{{item.id}}" data-value="talk" bindtap="act">待定</button>
+    <button wx:if="{{item.intentValue !== 'no'}}" disabled="{{busy}}" data-action="respond" data-roundid="{{item.id}}" data-value="no" bindtap="act">这次不想</button>
+  </view>
+  <view class="actions" wx:if="{{item.canConfirm || item.canPick || item.canReturn}}">
+    <button wx:if="{{item.canConfirm}}" class="primary" disabled="{{busy}}" data-action="confirm" data-roundid="{{item.id}}" data-proposalid="{{item.proposalId}}" bindtap="act">确认安排</button>
+    <button wx:if="{{item.canPick}}" disabled="{{busy}}" data-action="pick" data-roundid="{{item.id}}" bindtap="act">{{item.proposal || item.confirmed ? '提议改时间' : '选时间'}}</button>
+    <button wx:if="{{item.proposal}}" class="quiet" disabled="{{busy}}" data-action="withdraw" data-roundid="{{item.id}}" data-proposalid="{{item.proposalId}}" bindtap="act">{{item.canConfirm ? '这次不安排' : '撤回提议'}}</button>
+    <button wx:if="{{item.canReturn && !item.proposal}}" class="quiet" disabled="{{busy}}" data-action="return" data-roundid="{{item.id}}" bindtap="act">留待以后</button>
+  </view>
+</view>

@@ -1,0 +1,11 @@
+{
+  "name": "together-planner-function",
+  "version": "1.4.0",
+  "private": true,
+  "main": "index.js",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@cloudbase/node-sdk": "3.18.1",
+    "wx-server-sdk": "3.0.1"
+  }
+}

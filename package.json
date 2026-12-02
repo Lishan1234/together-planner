@@ -1,0 +1,26 @@
+{
+  "name": "together-planner",
+  "private": true,
+  "version": "1.5.12",
+  "description": "双人排期工作台与微信小程序，共享云端数据",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "preview": "node scripts/preview-diet.mjs --demo",
+    "test": "node --test tests/*.test.cjs apps/miniprogram/tests/*.test.cjs",
+    "check": "node scripts/check.mjs",
+    "check:deployment": "node scripts/check.mjs --configured",
+    "build": "node scripts/build.mjs",
+    "setup-space": "node scripts/setup-space.cjs",
+    "check:native": "node scripts/check-native.mjs",
+    "build:desktop": "node scripts/build-desktop.mjs",
+    "build:desktop:windows": "node scripts/build-desktop-windows.mjs"
+  },
+  "devDependencies": {
+    "@cloudbase/manager-node": "5.10.0",
+    "@cloudbase/node-sdk": "3.18.1",
+    "jsdom": "26.1.0"
+  },
+  "releaseName": "1.5.12_desktop_work_clock"
+}

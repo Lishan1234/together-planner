@@ -1,0 +1,32 @@
+{
+  "description": "一起安排 · 双人愿望、日程与生活记事，与网页共享云端数据",
+  "miniprogramRoot": "./",
+  "cloudfunctionRoot": "../../cloudfunctions/",
+  "compileType": "miniprogram",
+  "appid": "wx70180ed7c1d9c64d",
+  "projectname": "together-planner",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "minified": true,
+    "postcss": true,
+    "urlCheck": true
+  },
+  "packOptions": {
+    "ignore": [
+      {
+        "type": "folder",
+        "value": "tests"
+      },
+      {
+        "type": "folder",
+        "value": "scripts"
+      },
+      {
+        "type": "file",
+        "value": "README.md"
+      }
+    ]
+  },
+  "condition": {}
+}

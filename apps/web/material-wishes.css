@@ -1,0 +1,78 @@
+#together-weekend .tw-material-wish-tabs {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+#together-weekend .tw-material-wish-tabs [aria-pressed="true"] {
+  border-color: var(--tw-main);
+  background: var(--tw-tint);
+  color: var(--tw-main);
+  font-weight: 500;
+}
+#together-weekend .tw-material-wish-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 14px;
+  align-items: start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#together-weekend .tw-material-wish-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+#together-weekend .tw-material-wish-price {
+  color: var(--tw-main);
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+#together-weekend .tw-material-wish-date {
+  color: var(--tw-muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  margin: 4px 0 0;
+}
+#together-weekend .tw-material-wish-note {
+  margin: 12px 0 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#together-weekend .tw-material-wish-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--tw-main);
+  font-size: 12px;
+  text-underline-offset: 3px;
+}
+#together-weekend .tw-material-wish-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 7px;
+  border-top: 1px solid var(--tw-line);
+  padding-top: 10px;
+  margin-top: 13px;
+}
+#together-weekend .tw-material-wish-actions .tw-button {
+  padding: 4px 8px;
+  min-height: 32px;
+}
+#together-weekend .tw-material-wish-empty {
+  border: 1px dashed var(--tw-line);
+  border-radius: 13px;
+  padding: 20px 18px;
+  margin: 0;
+  background: var(--tw-surface);
+  color: var(--tw-muted);
+}
+@media (pointer: coarse) {
+  #together-weekend .tw-material-wish-actions .tw-button,
+  #together-weekend .tw-material-wish-tabs .tw-button {
+    min-height: 44px;
+  }
+}

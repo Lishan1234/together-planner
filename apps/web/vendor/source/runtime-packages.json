@@ -1,0 +1,192 @@
+[
+  {
+    "name": "@cloudbase/adapter-interface",
+    "version": "0.7.2",
+    "license": "MIT",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/adapter-wx_mp",
+    "version": "1.4.1",
+    "license": "MIT",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/ai",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/analytics",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/apis",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/app",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/auth",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/cloudrun",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/database",
+    "version": "0.11.0",
+    "license": "ISC",
+    "noticeFiles": []
+  },
+  {
+    "name": "@cloudbase/functions",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/js-sdk",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/model",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/mysql",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/oauth",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/realtime",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/storage",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/utilities",
+    "version": "3.0.1",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@cloudbase/wx-cloud-client-sdk",
+    "version": "1.8.11",
+    "license": "MIT",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "@mattiasbuelens/web-streams-adapter",
+    "version": "0.1.0",
+    "license": "MIT",
+    "noticeFiles": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "name": "bson",
+    "version": "7.3.3",
+    "license": "Apache-2.0",
+    "noticeFiles": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "name": "jwt-decode",
+    "version": "3.1.2",
+    "license": "MIT",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "lodash",
+    "version": "4.18.1",
+    "license": "MIT",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "text-encoding-shim",
+    "version": "1.0.5",
+    "license": "MIT",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "web-streams-polyfill",
+    "version": "4.5.0",
+    "license": "MIT",
+    "noticeFiles": [
+      "LICENSE"
+    ]
+  }
+]

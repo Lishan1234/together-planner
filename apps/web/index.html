@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一起安排 · 双人空间</title>
+<link rel="stylesheet" href="planner.css">
+<link rel="stylesheet" href="searchable-select.css">
+<link rel="stylesheet" href="diet.css">
+<link rel="stylesheet" href="fitness.css">
+<link rel="stylesheet" href="weight.css">
+<link rel="stylesheet" href="todos.css">
+<link rel="stylesheet" href="material-wishes.css">
+</head>
+<body>
+<div id="together-weekend" lang="zh-CN">
+  <section class="tw-login" id="tw-login" aria-labelledby="tw-login-title">
+    <span class="tw-mark" aria-hidden="true">约</span><h1 id="tw-login-title">一起安排</h1><p>两个人的愿望、时间和生活记事</p>
+    <form id="tw-login-form"><label class="tw-field">邮箱或用户名<input name="identifier" required autocomplete="username"></label><label class="tw-field">密码<input name="password" required type="password" autocomplete="current-password"></label><button type="submit" class="tw-button tw-primary cursor-interaction" id="tw-login-submit">登录双人空间</button></form>
+    <p id="tw-login-message" role="status" aria-live="polite">正在检查云端连接…</p>
+    <button type="button" class="tw-button tw-quiet cursor-interaction" data-action="retry-connection">重新连接</button>
+    <div id="tw-file-preview" hidden><a class="tw-button tw-primary" href="http://127.0.0.1:4173/">打开本地预览</a><p>如果预览还没启动，在项目目录运行 <code>npm run preview</code>。</p></div>
+  </section>
+  <div class="tw-app" hidden>
+    <header class="tw-top">
+      <div class="tw-brand"><span class="tw-mark" aria-hidden="true">约</span><span>一起安排</span><span class="tw-demo">双人空间</span><a class="tw-release-link" href="changelog.html">更新日志 · v1.5.12</a></div>
+      <div class="tw-identity"><span id="tw-identity-name"></span><button type="button" class="tw-button tw-quiet" data-action="open-requirements">需求池</button><button type="button" class="tw-button tw-quiet" data-action="open-notifications" id="tw-notifications-button">对方动态</button><button type="button" class="tw-button tw-quiet cursor-interaction" data-action="create-binding">绑定小程序</button><button type="button" class="tw-button tw-quiet cursor-interaction" data-action="export-data">导出备份</button><button type="button" class="tw-button tw-quiet cursor-interaction" data-action="sign-out">退出</button></div>
+    </header>
+    <div class="tw-shell">
+      <main class="tw-main">
+        <nav class="tw-page-nav" aria-label="空间功能"><button type="button" class="tw-button" data-page="planner" aria-pressed="true">安排与愿望</button><button type="button" class="tw-button" data-page="diet" aria-pressed="false">饮食记录</button><button type="button" class="tw-button" data-page="fitness" aria-pressed="false">运动</button><button type="button" class="tw-button" data-page="todos" aria-pressed="false">任务管理器</button><button type="button" class="tw-button" data-page="weekly-report" aria-pressed="false">周报</button><button type="button" class="tw-button" data-page="materials" aria-pressed="false">物料心愿单</button></nav>
+        <div class="tw-page-heading"><div><span class="tw-eyebrow" id="tw-kicker"></span><h2 id="tw-title">一周时间窗口</h2></div><button type="button" class="tw-button tw-primary cursor-interaction" data-action="new" id="tw-page-new"><span aria-hidden="true">＋</span> 记个愿望</button><button type="button" class="tw-button tw-primary" data-action="material-wish-add" hidden><span aria-hidden="true">＋</span> 加入心愿单</button><div class="tw-page-actions" id="tw-weekly-copy-actions" hidden><span class="tw-label" id="tw-weekly-copy-status" role="status"></span><button type="button" class="tw-button tw-primary cursor-interaction" data-action="copy-weekly-report">复制周报</button></div></div>
+        <div class="tw-week-picker"><button type="button" class="tw-button cursor-interaction" data-action="previous-week" aria-label="查看上一周">← 上一周</button><input class="tw-week-field" type="date" id="tw-week-date" min="1900-01-01" max="2099-12-31" aria-label="选择日期，查看所在的一周"><button type="button" class="tw-button cursor-interaction" data-action="next-week" aria-label="查看下一周">下一周 →</button><button type="button" class="tw-button tw-quiet cursor-interaction" data-action="current-week">回到本周</button></div>
+        <div id="tw-content"></div>
+        <div id="tw-feedback" class="tw-feedback" role="status" aria-live="polite"></div>
+        <button type="button" id="tw-retry-save" class="tw-button cursor-interaction" data-action="retry-save" hidden>核对上次保存</button>
+      </main>
+    </div>
+    <section class="tw-binding" id="tw-binding" hidden aria-label="绑定微信小程序"><p>在小程序的绑定页面输入这个一次性绑定码：</p><output id="tw-binding-code"></output><p id="tw-binding-expiry"></p><button type="button" class="tw-button cursor-interaction" data-action="close-binding">收起</button></section>
+    <footer class="tw-footer"><span id="tw-connection" role="status" aria-live="polite">正在连接云端</span></footer>
+  </div>
+  <section id="tw-release-notice" class="tw-release-notice" role="dialog" aria-modal="false" aria-labelledby="tw-release-title" hidden>
+    <span class="tw-eyebrow">更新公告 · v1.5.4</span>
+    <h2 id="tw-release-title">事件标签联动周报</h2>
+    <p>在「事件管理」编辑顶层事件，可选择生活、学习、整理或运动。子事件沿用上级标签，留空默认归工作。</p>
+    <p>周报按标签归类项目下的待办和会议。</p>
+    <a href="changelog.html" target="_blank" rel="noopener">查看完整公告 ↗</a>
+    <p id="tw-release-error" role="status" aria-live="polite"></p>
+    <button type="button" class="tw-button tw-primary" data-action="ack-release">我知道啦，Liza好棒！</button>
+  </section>
+  <section class="tw-editor" id="tw-editor" role="dialog" aria-modal="false" aria-labelledby="tw-editor-title" hidden></section>
+</div>
+
+<script src="vendor/cloudbase-3.0.1.js" defer></script>
+<script src="config.js" defer></script>
+<script src="cloud-client.js" defer></script>
+<script src="view-model.js" defer></script>
+<script src="activity.js" defer></script>
+<script src="searchable-select.js" defer></script>
+<script src="diet.js" defer></script>
+<script src="calendar-sports.js" defer></script>
+<script src="fitness.js" defer></script>
+<script src="weight.js" defer></script>
+<script src="todos.js" defer></script>
+<script src="todo-events.js" defer></script>
+<script src="weekly-report.js" defer></script>
+<script src="material-wishes.js" defer></script>
+<script src="planner.js" defer></script>
+</body>
+</html>

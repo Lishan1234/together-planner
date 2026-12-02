@@ -1,0 +1,46 @@
+<view class="page">
+  <view class="row page-heading"><view><view class="eyebrow">一直以来 · 想做的</view><view class="heading">一直想做的</view></view><button disabled="{{busy}}" class="primary" wx:if="{{status === 'ready'}}" bindtap="newWish">＋ 记一个</button></view>
+  <view class="wish-intro"><view class="muted">先存想法，提到某一周后，再请对方回应。</view><button wx:if="{{status === 'ready'}}" disabled="{{busy}}" class="quiet requirements-link" bindtap="openRequirements">需求池 →</button></view>
+  <view wx:if="{{status === 'loading'}}" class="loading">正在读取愿望…</view>
+  <view wx:if="{{pendingSave}}" class="error">有一项{{pendingSave.label}}没有得到保存确认。先核对原保存，再提交其他内容。<button disabled="{{busy}}" loading="{{busy}}" bindtap="retryPending">核对上次保存</button></view>
+  <view wx:if="{{error}}" class="error">{{error}}<button disabled="{{busy}}" wx:if="{{status !== 'setup'}}" class="quiet" bindtap="retry">刷新重试</button></view>
+  <block wx:if="{{status === 'ready'}}">
+    <picker disabled="{{busy}}" mode="date" value="{{week}}" start="1900-01-01" end="2199-12-31" bindchange="selectWeek"><view class="week-select">提到哪一周：{{weekLabel}} ▾</view></picker>
+    <input disabled="{{busy}}" class="search" value="{{search}}" bindinput="searchInput" placeholder="找一个愿望" maxlength="60" />
+    <view wx:if="{{!totalCount}}" class="empty">还没有愿望。想做的事，随时记在这里。</view>
+    <view wx:if="{{totalCount && !wishes.length}}" class="empty">没有找到对应的愿望。</view>
+    <view wx:for="{{wishes}}" wx:key="id" class="card">
+      <view class="caption">{{item.ownerLabel}}</view>
+      <view class="card-title" data-id="{{item.id}}" bindtap="openWishDetail" aria-role="button" aria-label="查看{{item.title}}详情和操作历史">{{item.title}} ›</view>
+      <view class="actions"><button class="primary" disabled="{{busy}}" data-id="{{item.id}}" bindtap="promote">放入本周 · 选时间</button></view>
+      <view wx:if="{{item.canEdit}}" class="wish-tools"><button disabled="{{busy}}" class="quiet" data-id="{{item.id}}" bindtap="editWish">编辑</button><button disabled="{{busy}}" class="quiet wish-delete" data-id="{{item.id}}" bindtap="deleteWish">删除</button></view>
+      <view wx:if="{{item.expanded}}" class="history"><view wx:for="{{item.history}}" wx:for-item="round" wx:key="id" class="history-row"><view>{{round.title}} · {{round.duration}} 小时</view><view>{{round.weekStart}} 起 · {{round.status}}</view><view wx:if="{{round.confirmedLabel}}" class="muted">约定：{{round.confirmedLabel}}</view><view wx:if="{{round.proposalLabel}}" class="muted">候选：{{round.proposalLabel}}</view><button disabled="{{busy}}" class="quiet" data-week="{{round.weekStart}}" bindtap="openWeek">查看这一周 →</button></view><view wx:if="{{item.historyPageCount > 1}}" class="row"><button class="quiet" disabled="{{!item.historyPage}}" data-step="-1" bindtap="changeHistoryPage">上一页</button><text class="caption">{{item.historyPage + 1}} / {{item.historyPageCount}}</text><button class="quiet" disabled="{{item.historyPage + 1 >= item.historyPageCount}}" data-step="1" bindtap="changeHistoryPage">下一页</button></view></view>
+    </view>
+    <view wx:if="{{pageCount > 1}}" class="row"><button class="quiet" disabled="{{!pageIndex}}" data-step="-1" bindtap="changePage">上一页</button><text class="caption">{{pageIndex + 1}} / {{pageCount}}</text><button class="quiet" disabled="{{pageIndex + 1 >= pageCount}}" data-step="1" bindtap="changePage">下一页</button></view>
+  </block>
+  <view wx:if="{{localError && !formOpen}}" class="error">{{localError}}</view>
+</view>
+<block wx:if="{{formOpen}}">
+  <view class="sheet-mask" catchtap="backdropForm" catchtouchmove="stopSheetTouch"></view>
+  <view class="sheet wish-sheet {{formMode === 'delete' ? 'delete-sheet' : ''}}" catchtap="stopSheetTouch" catchtouchmove="stopSheetTouch">
+    <view class="sheet-handle"></view>
+    <view class="sheet-heading"><view class="sheet-title">{{formMode === 'edit' ? '编辑愿望' : formMode === 'delete' ? '删除这个愿望？' : '记一个愿望'}}</view><button disabled="{{busy}}" class="quiet sheet-close" aria-label="关闭" bindtap="closeForm">×</button></view>
+    <scroll-view scroll-y="{{true}}" class="sheet-body">
+      <block wx:if="{{formMode === 'delete'}}">
+        <view class="delete-wish-title">{{deleteTarget.title}}</view>
+        <view class="muted delete-explanation">会从愿望清单隐藏，记录仍会保留。已有周安排、回应和确认时间都会保留。</view>
+      </block>
+      <block wx:else>
+        <label class="field"><text class="field-label">想做什么</text><input disabled="{{busy}}" value="{{draft.title}}" maxlength="120" cursor-spacing="80" adjust-position="{{true}}" data-field="title" bindinput="draftInput" placeholder="比如，一起看一次日出" /></label>
+        <label class="field"><text class="field-label">补充想法 · 选填</text><textarea disabled="{{busy}}" value="{{draft.note}}" maxlength="2000" fixed="{{true}}" cursor-spacing="80" adjust-position="{{true}}" data-field="note" bindinput="draftInput" placeholder="有什么特别在意的地方" /></label>
+        <view class="field"><text class="field-label">预计时长</text><picker disabled="{{busy}}" range="{{durations}}" value="{{durationIndex}}" bindchange="durationChange"><view class="picker-value">{{durations[durationIndex]}} ▾</view></picker></view>
+        <view wx:if="{{formMode === 'edit'}}" class="caption edit-explanation">只更新长期愿望，已有周安排仍保留当时的内容和双方回应。</view>
+      </block>
+      <view wx:if="{{formStale && !pendingSave && !busy}}" class="error">这条愿望已更新，草稿还在。请关闭后重新打开，核对最新内容。</view>
+      <view wx:if="{{localError}}" class="error">{{localError}}</view>
+      <view wx:if="{{pendingSave}}" class="error">上次{{pendingSave.label}}的保存结果还需核对。<button disabled="{{busy}}" loading="{{busy}}" bindtap="retryPending">核对上次保存</button></view>
+      <view wx:if="{{formMode === 'delete'}}" class="delete-actions"><button class="danger" disabled="{{busy || pendingSave || formStale}}" loading="{{busy}}" bindtap="confirmDelete">删除愿望</button><button disabled="{{busy}}" bindtap="closeForm">保留愿望</button></view>
+      <button wx:else class="primary wish-save" disabled="{{busy || pendingSave || formStale}}" loading="{{busy}}" bindtap="saveWish">{{formMode === 'edit' ? '保存修改' : '存进长期愿望'}}</button>
+    </scroll-view>
+  </view>
+</block>

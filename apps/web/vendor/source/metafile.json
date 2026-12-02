@@ -1,0 +1,5048 @@
+{
+  "inputs": {
+    "node_modules/@cloudbase/utilities/dist/esm/constants/common.js": {
+      "bytes": 2226,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/esm/constants/errors.js": {
+      "bytes": 1063,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/esm/constants/index.js": {
+      "bytes": 572,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/constants/common.js",
+          "kind": "import-statement",
+          "original": "./common"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/constants/errors.js",
+          "kind": "import-statement",
+          "original": "./errors"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/adapter-interface/dist/cmjs/types.js": {
+      "bytes": 620,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/adapter-interface/dist/cmjs/utils.js": {
+      "bytes": 625,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/adapter-interface/dist/cmjs/index.js": {
+      "bytes": 234,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/adapter-interface/dist/cmjs/types.js",
+          "kind": "require-call",
+          "original": "./types"
+        },
+        {
+          "path": "node_modules/@cloudbase/adapter-interface/dist/cmjs/utils.js",
+          "kind": "require-call",
+          "original": "./utils"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/utilities/dist/esm/libs/util.js": {
+      "bytes": 29541,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/constants/index.js",
+          "kind": "import-statement",
+          "original": "../constants"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/esm/adapters/platforms/web.js": {
+      "bytes": 34777,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/adapter-interface/dist/cmjs/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/adapter-interface"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/libs/util.js",
+          "kind": "import-statement",
+          "original": "../../libs/util"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/constants/common.js",
+          "kind": "import-statement",
+          "original": "../../constants/common"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/esm/adapters/index.js": {
+      "bytes": 3871,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/adapters/platforms/web.js",
+          "kind": "import-statement",
+          "original": "./platforms/web"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/libs/util.js",
+          "kind": "import-statement",
+          "original": "../libs/util"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/esm/libs/cache.js": {
+      "bytes": 24326,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/adapter-interface/dist/cmjs/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/adapter-interface"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/libs/util.js",
+          "kind": "import-statement",
+          "original": "./util"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/constants/index.js",
+          "kind": "import-statement",
+          "original": "../constants"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/esm/libs/events.js": {
+      "bytes": 12833,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/libs/util.js",
+          "kind": "import-statement",
+          "original": "./util"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/esm/libs/langEvent.js": {
+      "bytes": 768,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/libs/events.js",
+          "kind": "import-statement",
+          "original": "./events"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/esm/helpers/decorators.js": {
+      "bytes": 30340,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/libs/util.js",
+          "kind": "import-statement",
+          "original": "../libs/util"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/constants/index.js",
+          "kind": "import-statement",
+          "original": "../constants"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/esm/helpers/index.js": {
+      "bytes": 332,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/helpers/decorators.js",
+          "kind": "import-statement",
+          "original": "./decorators"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/esm/libs/abortController.js": {
+      "bytes": 2179,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/jwt-decode/build/jwt-decode.esm.js": {
+      "bytes": 1272,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/esm/index.js": {
+      "bytes": 2055,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/constants/index.js",
+          "kind": "import-statement",
+          "original": "./constants"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/adapters/index.js",
+          "kind": "import-statement",
+          "original": "./adapters"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/libs/cache.js",
+          "kind": "import-statement",
+          "original": "./libs/cache"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/libs/events.js",
+          "kind": "import-statement",
+          "original": "./libs/events"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/libs/langEvent.js",
+          "kind": "import-statement",
+          "original": "./libs/langEvent"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/libs/util.js",
+          "kind": "import-statement",
+          "original": "./libs/util"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/helpers/index.js",
+          "kind": "import-statement",
+          "original": "./helpers"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/libs/abortController.js",
+          "kind": "import-statement",
+          "original": "./libs/abortController"
+        },
+        {
+          "path": "node_modules/jwt-decode/build/jwt-decode.esm.js",
+          "kind": "import-statement",
+          "original": "jwt-decode"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/app/dist/esm/libs/component.js": {
+      "bytes": 14321,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/web-streams-polyfill/dist/ponyfill.mjs": {
+      "bytes": 71188,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/adapter-wx_mp/dist/esm/utils.js": {
+      "bytes": 3206,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/adapter-wx_mp/dist/esm/index.js": {
+      "bytes": 25693,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/adapter-interface/dist/cmjs/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/adapter-interface"
+        },
+        {
+          "path": "node_modules/web-streams-polyfill/dist/ponyfill.mjs",
+          "kind": "import-statement",
+          "original": "web-streams-polyfill"
+        },
+        {
+          "path": "node_modules/@cloudbase/adapter-wx_mp/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "./utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/app/dist/esm/libs/adapter.js": {
+      "bytes": 17147,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/adapter-wx_mp/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/adapter-wx_mp"
+        },
+        {
+          "path": "node_modules/@cloudbase/adapter-interface/dist/cmjs/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/adapter-interface"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/app/dist/esm/libs/cache.js": {
+      "bytes": 3914,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/app/dist/esm/constants/common.js": {
+      "bytes": 13668,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/app/dist/esm/libs/request.js": {
+      "bytes": 59412,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/app/dist/esm/constants/common.js",
+          "kind": "import-statement",
+          "original": "../constants/common"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        },
+        {
+          "path": "node_modules/@cloudbase/app/dist/esm/libs/cache.js",
+          "kind": "import-statement",
+          "original": "./cache"
+        },
+        {
+          "path": "node_modules/@cloudbase/app/dist/esm/libs/adapter.js",
+          "kind": "import-statement",
+          "original": "./adapter"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/app/dist/esm/libs/lang.js": {
+      "bytes": 8255,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/app/dist/esm/index.js": {
+      "bytes": 34682,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        },
+        {
+          "path": "node_modules/@cloudbase/app/dist/esm/libs/component.js",
+          "kind": "import-statement",
+          "original": "./libs/component"
+        },
+        {
+          "path": "node_modules/@cloudbase/app/dist/esm/libs/adapter.js",
+          "kind": "import-statement",
+          "original": "./libs/adapter"
+        },
+        {
+          "path": "node_modules/@cloudbase/app/dist/esm/libs/cache.js",
+          "kind": "import-statement",
+          "original": "./libs/cache"
+        },
+        {
+          "path": "node_modules/@cloudbase/app/dist/esm/libs/request.js",
+          "kind": "import-statement",
+          "original": "./libs/request"
+        },
+        {
+          "path": "node_modules/@cloudbase/app/dist/esm/constants/common.js",
+          "kind": "import-statement",
+          "original": "./constants/common"
+        },
+        {
+          "path": "node_modules/@cloudbase/app/dist/esm/libs/lang.js",
+          "kind": "import-statement",
+          "original": "./libs/lang"
+        },
+        {
+          "path": "node_modules/@cloudbase/app/dist/esm/constants/common.js",
+          "kind": "import-statement",
+          "original": "./constants/common"
+        },
+        {
+          "path": "node_modules/@cloudbase/app/dist/esm/libs/lang.js",
+          "kind": "import-statement",
+          "original": "./libs/lang"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/auth/consts.js": {
+      "bytes": 6814,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/oauth2client/consts.js": {
+      "bytes": 796,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/auth/consts.js",
+          "kind": "import-statement",
+          "original": "../auth/consts"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/utils/uuid.js": {
+      "bytes": 235,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/utils/index.js": {
+      "bytes": 1500,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/utils/function/single-promise.js": {
+      "bytes": 1024,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/utils/base64.js": {
+      "bytes": 3602,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/utils/mp.js": {
+      "bytes": 1477,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/oauth2client/oauth2client.js": {
+      "bytes": 26203,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/oauth2client/consts.js",
+          "kind": "import-statement",
+          "original": "./consts"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/auth/consts.js",
+          "kind": "import-statement",
+          "original": "../auth/consts"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/uuid.js",
+          "kind": "import-statement",
+          "original": "../utils/uuid"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/index.js",
+          "kind": "import-statement",
+          "original": "../utils/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/function/single-promise.js",
+          "kind": "import-statement",
+          "original": "../utils/function/single-promise"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/base64.js",
+          "kind": "import-statement",
+          "original": "../utils/base64"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/mp.js",
+          "kind": "import-statement",
+          "original": "../utils/mp"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/cjs/constants/common.js": {
+      "bytes": 2568,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/utilities/dist/cjs/constants/errors.js": {
+      "bytes": 1150,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/utilities/dist/cjs/constants/index.js": {
+      "bytes": 1380,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/constants/common.js",
+          "kind": "require-call",
+          "original": "./common"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/constants/errors.js",
+          "kind": "require-call",
+          "original": "./errors"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/utilities/dist/cjs/libs/util.js": {
+      "bytes": 31221,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/constants/index.js",
+          "kind": "require-call",
+          "original": "../constants"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/utilities/dist/cjs/libs/events.js": {
+      "bytes": 13289,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/libs/util.js",
+          "kind": "require-call",
+          "original": "./util"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/captcha/captcha-dom.js": {
+      "bytes": 5923,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/libs/events.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities/dist/cjs/libs/events"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/libs/util.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities/dist/cjs/libs/util"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/captcha/captcha.js": {
+      "bytes": 3842,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/auth/consts.js",
+          "kind": "import-statement",
+          "original": "../auth/consts"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/oauth2client/oauth2client.js",
+          "kind": "import-statement",
+          "original": "../oauth2client/oauth2client"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/mp.js",
+          "kind": "import-statement",
+          "original": "../utils/mp"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/captcha/captcha-dom.js",
+          "kind": "import-statement",
+          "original": "./captcha-dom"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/utils/urlSearchParams.js": {
+      "bytes": 1620,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/auth/auth-error.js": {
+      "bytes": 270,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/utils/encryptlong/index.js": {
+      "bytes": 93843,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/utils/encrypt.js": {
+      "bytes": 570,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/encryptlong/index.js",
+          "kind": "import-statement",
+          "original": "./encryptlong"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/index.js",
+          "kind": "import-statement",
+          "original": "./index"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/auth/apis.js": {
+      "bytes": 26586,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/auth/consts.js",
+          "kind": "import-statement",
+          "original": "./consts"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/oauth2client/oauth2client.js",
+          "kind": "import-statement",
+          "original": "../oauth2client/oauth2client"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/captcha/captcha.js",
+          "kind": "import-statement",
+          "original": "../captcha/captcha"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/index.js",
+          "kind": "import-statement",
+          "original": "../utils"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/urlSearchParams.js",
+          "kind": "import-statement",
+          "original": "../utils/urlSearchParams"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/auth/auth-error.js",
+          "kind": "import-statement",
+          "original": "./auth-error"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/encrypt.js",
+          "kind": "require-call",
+          "original": "../utils/encrypt"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/encrypt.js",
+          "kind": "dynamic-import",
+          "original": "../utils/encrypt"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/auth/models.js": {
+      "bytes": 11,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/oauth/dist/esm/index.js": {
+      "bytes": 1996,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/oauth2client/oauth2client.js",
+          "kind": "import-statement",
+          "original": "./oauth2client/oauth2client"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/auth/apis.js",
+          "kind": "import-statement",
+          "original": "./auth/apis"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/auth/consts.js",
+          "kind": "import-statement",
+          "original": "./auth/consts"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/auth/apis.js",
+          "kind": "import-statement",
+          "original": "./auth/apis"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/auth/consts.js",
+          "kind": "import-statement",
+          "original": "./auth/consts"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/auth/auth-error.js",
+          "kind": "import-statement",
+          "original": "./auth/auth-error"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/auth/models.js",
+          "kind": "import-statement",
+          "original": "./auth/models"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/utils/base64.js",
+          "kind": "import-statement",
+          "original": "./utils/base64"
+        },
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/auth/consts.js",
+          "kind": "import-statement",
+          "original": "./auth/consts"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/utilities/dist/cjs/helpers/decorators.js": {
+      "bytes": 30487,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/libs/util.js",
+          "kind": "require-call",
+          "original": "../libs/util"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/constants/index.js",
+          "kind": "require-call",
+          "original": "../constants"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/utilities/dist/cjs/helpers/index.js": {
+      "bytes": 1115,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/helpers/decorators.js",
+          "kind": "require-call",
+          "original": "./decorators"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/utilities/dist/cjs/libs/cache.js": {
+      "bytes": 24570,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/adapter-interface/dist/cmjs/index.js",
+          "kind": "require-call",
+          "original": "@cloudbase/adapter-interface"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/libs/util.js",
+          "kind": "require-call",
+          "original": "./util"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/constants/index.js",
+          "kind": "require-call",
+          "original": "../constants"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/utilities/dist/cjs/adapters/platforms/web.js": {
+      "bytes": 34833,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/adapter-interface/dist/cmjs/index.js",
+          "kind": "require-call",
+          "original": "@cloudbase/adapter-interface"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/libs/util.js",
+          "kind": "require-call",
+          "original": "../../libs/util"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/constants/common.js",
+          "kind": "require-call",
+          "original": "../../constants/common"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/utilities/dist/cjs/adapters/index.js": {
+      "bytes": 5152,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/adapters/platforms/web.js",
+          "kind": "require-call",
+          "original": "./platforms/web"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/libs/util.js",
+          "kind": "require-call",
+          "original": "../libs/util"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/auth/dist/esm/utilities.js": {
+      "bytes": 2099,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/libs/util.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities/dist/cjs/libs/util"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/constants/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities/dist/cjs/constants"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/helpers/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities/dist/cjs/helpers"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/libs/events.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities/dist/cjs/libs/events"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/libs/cache.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities/dist/cjs/libs/cache"
+        },
+        {
+          "path": "node_modules/@cloudbase/adapter-wx_mp/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/adapter-wx_mp"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/adapters/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities/dist/cjs/adapters"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/auth/dist/esm/adapter.js": {
+      "bytes": 33002,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/auth/dist/esm/utilities.js",
+          "kind": "import-statement",
+          "original": "./utilities"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/auth/dist/esm/utils.js": {
+      "bytes": 5943,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/auth/dist/esm/index.js": {
+      "bytes": 355882,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/oauth/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/oauth"
+        },
+        {
+          "path": "node_modules/@cloudbase/auth/dist/esm/adapter.js",
+          "kind": "import-statement",
+          "original": "./adapter"
+        },
+        {
+          "path": "node_modules/@cloudbase/auth/dist/esm/utilities.js",
+          "kind": "import-statement",
+          "original": "./utilities"
+        },
+        {
+          "path": "node_modules/@cloudbase/auth/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "./utils"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/cloudrun/dist/esm/index.js": {
+      "bytes": 15450,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/functions/dist/esm/index.js": {
+      "bytes": 22025,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        },
+        {
+          "path": "node_modules/@cloudbase/cloudrun/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/cloudrun"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/storage/dist/esm/storage.js": {
+      "bytes": 87453,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/storage/dist/esm/supabase/errors.js": {
+      "bytes": 5159,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/storage/dist/esm/supabase/index.js": {
+      "bytes": 83995,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        },
+        {
+          "path": "node_modules/@cloudbase/storage/dist/esm/storage.js",
+          "kind": "import-statement",
+          "original": "../storage"
+        },
+        {
+          "path": "node_modules/@cloudbase/storage/dist/esm/supabase/errors.js",
+          "kind": "import-statement",
+          "original": "./errors"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/storage/dist/esm/index.js": {
+      "bytes": 8255,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/storage/dist/esm/storage.js",
+          "kind": "import-statement",
+          "original": "./storage"
+        },
+        {
+          "path": "node_modules/@cloudbase/storage/dist/esm/supabase/index.js",
+          "kind": "import-statement",
+          "original": "./supabase"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/lodash/_freeGlobal.js": {
+      "bytes": 173,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_root.js": {
+      "bytes": 300,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_freeGlobal.js",
+          "kind": "require-call",
+          "original": "./_freeGlobal"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_Symbol.js": {
+      "bytes": 118,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getRawTag.js": {
+      "bytes": 1139,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_Symbol.js",
+          "kind": "require-call",
+          "original": "./_Symbol"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_objectToString.js": {
+      "bytes": 565,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseGetTag.js": {
+      "bytes": 792,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_Symbol.js",
+          "kind": "require-call",
+          "original": "./_Symbol"
+        },
+        {
+          "path": "node_modules/lodash/_getRawTag.js",
+          "kind": "require-call",
+          "original": "./_getRawTag"
+        },
+        {
+          "path": "node_modules/lodash/_objectToString.js",
+          "kind": "require-call",
+          "original": "./_objectToString"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isObject.js": {
+      "bytes": 733,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isFunction.js": {
+      "bytes": 993,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseGetTag.js",
+          "kind": "require-call",
+          "original": "./_baseGetTag"
+        },
+        {
+          "path": "node_modules/lodash/isObject.js",
+          "kind": "require-call",
+          "original": "./isObject"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_coreJsData.js": {
+      "bytes": 157,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_isMasked.js": {
+      "bytes": 564,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_coreJsData.js",
+          "kind": "require-call",
+          "original": "./_coreJsData"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_toSource.js": {
+      "bytes": 556,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseIsNative.js": {
+      "bytes": 1417,
+      "imports": [
+        {
+          "path": "node_modules/lodash/isFunction.js",
+          "kind": "require-call",
+          "original": "./isFunction"
+        },
+        {
+          "path": "node_modules/lodash/_isMasked.js",
+          "kind": "require-call",
+          "original": "./_isMasked"
+        },
+        {
+          "path": "node_modules/lodash/isObject.js",
+          "kind": "require-call",
+          "original": "./isObject"
+        },
+        {
+          "path": "node_modules/lodash/_toSource.js",
+          "kind": "require-call",
+          "original": "./_toSource"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getValue.js": {
+      "bytes": 325,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getNative.js": {
+      "bytes": 483,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseIsNative.js",
+          "kind": "require-call",
+          "original": "./_baseIsNative"
+        },
+        {
+          "path": "node_modules/lodash/_getValue.js",
+          "kind": "require-call",
+          "original": "./_getValue"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_defineProperty.js": {
+      "bytes": 233,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getNative.js",
+          "kind": "require-call",
+          "original": "./_getNative"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseAssignValue.js": {
+      "bytes": 625,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_defineProperty.js",
+          "kind": "require-call",
+          "original": "./_defineProperty"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/eq.js": {
+      "bytes": 799,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_assignValue.js": {
+      "bytes": 899,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseAssignValue.js",
+          "kind": "require-call",
+          "original": "./_baseAssignValue"
+        },
+        {
+          "path": "node_modules/lodash/eq.js",
+          "kind": "require-call",
+          "original": "./eq"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isArray.js": {
+      "bytes": 488,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isObjectLike.js": {
+      "bytes": 614,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isSymbol.js": {
+      "bytes": 682,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseGetTag.js",
+          "kind": "require-call",
+          "original": "./_baseGetTag"
+        },
+        {
+          "path": "node_modules/lodash/isObjectLike.js",
+          "kind": "require-call",
+          "original": "./isObjectLike"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_isKey.js": {
+      "bytes": 880,
+      "imports": [
+        {
+          "path": "node_modules/lodash/isArray.js",
+          "kind": "require-call",
+          "original": "./isArray"
+        },
+        {
+          "path": "node_modules/lodash/isSymbol.js",
+          "kind": "require-call",
+          "original": "./isSymbol"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_nativeCreate.js": {
+      "bytes": 187,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getNative.js",
+          "kind": "require-call",
+          "original": "./_getNative"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_hashClear.js": {
+      "bytes": 281,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_nativeCreate.js",
+          "kind": "require-call",
+          "original": "./_nativeCreate"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_hashDelete.js": {
+      "bytes": 445,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_hashGet.js": {
+      "bytes": 772,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_nativeCreate.js",
+          "kind": "require-call",
+          "original": "./_nativeCreate"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_hashHas.js": {
+      "bytes": 626,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_nativeCreate.js",
+          "kind": "require-call",
+          "original": "./_nativeCreate"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_hashSet.js": {
+      "bytes": 598,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_nativeCreate.js",
+          "kind": "require-call",
+          "original": "./_nativeCreate"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_Hash.js": {
+      "bytes": 747,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_hashClear.js",
+          "kind": "require-call",
+          "original": "./_hashClear"
+        },
+        {
+          "path": "node_modules/lodash/_hashDelete.js",
+          "kind": "require-call",
+          "original": "./_hashDelete"
+        },
+        {
+          "path": "node_modules/lodash/_hashGet.js",
+          "kind": "require-call",
+          "original": "./_hashGet"
+        },
+        {
+          "path": "node_modules/lodash/_hashHas.js",
+          "kind": "require-call",
+          "original": "./_hashHas"
+        },
+        {
+          "path": "node_modules/lodash/_hashSet.js",
+          "kind": "require-call",
+          "original": "./_hashSet"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_listCacheClear.js": {
+      "bytes": 218,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_assocIndexOf.js": {
+      "bytes": 487,
+      "imports": [
+        {
+          "path": "node_modules/lodash/eq.js",
+          "kind": "require-call",
+          "original": "./eq"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_listCacheDelete.js": {
+      "bytes": 775,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_assocIndexOf.js",
+          "kind": "require-call",
+          "original": "./_assocIndexOf"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_listCacheGet.js": {
+      "bytes": 420,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_assocIndexOf.js",
+          "kind": "require-call",
+          "original": "./_assocIndexOf"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_listCacheHas.js": {
+      "bytes": 403,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_assocIndexOf.js",
+          "kind": "require-call",
+          "original": "./_assocIndexOf"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_listCacheSet.js": {
+      "bytes": 553,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_assocIndexOf.js",
+          "kind": "require-call",
+          "original": "./_assocIndexOf"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_ListCache.js": {
+      "bytes": 869,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_listCacheClear.js",
+          "kind": "require-call",
+          "original": "./_listCacheClear"
+        },
+        {
+          "path": "node_modules/lodash/_listCacheDelete.js",
+          "kind": "require-call",
+          "original": "./_listCacheDelete"
+        },
+        {
+          "path": "node_modules/lodash/_listCacheGet.js",
+          "kind": "require-call",
+          "original": "./_listCacheGet"
+        },
+        {
+          "path": "node_modules/lodash/_listCacheHas.js",
+          "kind": "require-call",
+          "original": "./_listCacheHas"
+        },
+        {
+          "path": "node_modules/lodash/_listCacheSet.js",
+          "kind": "require-call",
+          "original": "./_listCacheSet"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_Map.js": {
+      "bytes": 195,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getNative.js",
+          "kind": "require-call",
+          "original": "./_getNative"
+        },
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_mapCacheClear.js": {
+      "bytes": 393,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_Hash.js",
+          "kind": "require-call",
+          "original": "./_Hash"
+        },
+        {
+          "path": "node_modules/lodash/_ListCache.js",
+          "kind": "require-call",
+          "original": "./_ListCache"
+        },
+        {
+          "path": "node_modules/lodash/_Map.js",
+          "kind": "require-call",
+          "original": "./_Map"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_isKeyable.js": {
+      "bytes": 430,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getMapData.js": {
+      "bytes": 400,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_isKeyable.js",
+          "kind": "require-call",
+          "original": "./_isKeyable"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_mapCacheDelete.js": {
+      "bytes": 450,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getMapData.js",
+          "kind": "require-call",
+          "original": "./_getMapData"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_mapCacheGet.js": {
+      "bytes": 330,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getMapData.js",
+          "kind": "require-call",
+          "original": "./_getMapData"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_mapCacheHas.js": {
+      "bytes": 382,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getMapData.js",
+          "kind": "require-call",
+          "original": "./_getMapData"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_mapCacheSet.js": {
+      "bytes": 489,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getMapData.js",
+          "kind": "require-call",
+          "original": "./_getMapData"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_MapCache.js": {
+      "bytes": 869,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_mapCacheClear.js",
+          "kind": "require-call",
+          "original": "./_mapCacheClear"
+        },
+        {
+          "path": "node_modules/lodash/_mapCacheDelete.js",
+          "kind": "require-call",
+          "original": "./_mapCacheDelete"
+        },
+        {
+          "path": "node_modules/lodash/_mapCacheGet.js",
+          "kind": "require-call",
+          "original": "./_mapCacheGet"
+        },
+        {
+          "path": "node_modules/lodash/_mapCacheHas.js",
+          "kind": "require-call",
+          "original": "./_mapCacheHas"
+        },
+        {
+          "path": "node_modules/lodash/_mapCacheSet.js",
+          "kind": "require-call",
+          "original": "./_mapCacheSet"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/memoize.js": {
+      "bytes": 2224,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_MapCache.js",
+          "kind": "require-call",
+          "original": "./_MapCache"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_memoizeCapped.js": {
+      "bytes": 633,
+      "imports": [
+        {
+          "path": "node_modules/lodash/memoize.js",
+          "kind": "require-call",
+          "original": "./memoize"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_stringToPath.js": {
+      "bytes": 840,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_memoizeCapped.js",
+          "kind": "require-call",
+          "original": "./_memoizeCapped"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_arrayMap.js": {
+      "bytes": 556,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseToString.js": {
+      "bytes": 1154,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_Symbol.js",
+          "kind": "require-call",
+          "original": "./_Symbol"
+        },
+        {
+          "path": "node_modules/lodash/_arrayMap.js",
+          "kind": "require-call",
+          "original": "./_arrayMap"
+        },
+        {
+          "path": "node_modules/lodash/isArray.js",
+          "kind": "require-call",
+          "original": "./isArray"
+        },
+        {
+          "path": "node_modules/lodash/isSymbol.js",
+          "kind": "require-call",
+          "original": "./isSymbol"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/toString.js": {
+      "bytes": 580,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseToString.js",
+          "kind": "require-call",
+          "original": "./_baseToString"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_castPath.js": {
+      "bytes": 569,
+      "imports": [
+        {
+          "path": "node_modules/lodash/isArray.js",
+          "kind": "require-call",
+          "original": "./isArray"
+        },
+        {
+          "path": "node_modules/lodash/_isKey.js",
+          "kind": "require-call",
+          "original": "./_isKey"
+        },
+        {
+          "path": "node_modules/lodash/_stringToPath.js",
+          "kind": "require-call",
+          "original": "./_stringToPath"
+        },
+        {
+          "path": "node_modules/lodash/toString.js",
+          "kind": "require-call",
+          "original": "./toString"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_isIndex.js": {
+      "bytes": 759,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_toKey.js": {
+      "bytes": 523,
+      "imports": [
+        {
+          "path": "node_modules/lodash/isSymbol.js",
+          "kind": "require-call",
+          "original": "./isSymbol"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseSet.js": {
+      "bytes": 1385,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_assignValue.js",
+          "kind": "require-call",
+          "original": "./_assignValue"
+        },
+        {
+          "path": "node_modules/lodash/_castPath.js",
+          "kind": "require-call",
+          "original": "./_castPath"
+        },
+        {
+          "path": "node_modules/lodash/_isIndex.js",
+          "kind": "require-call",
+          "original": "./_isIndex"
+        },
+        {
+          "path": "node_modules/lodash/isObject.js",
+          "kind": "require-call",
+          "original": "./isObject"
+        },
+        {
+          "path": "node_modules/lodash/_toKey.js",
+          "kind": "require-call",
+          "original": "./_toKey"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/set.js": {
+      "bytes": 960,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseSet.js",
+          "kind": "require-call",
+          "original": "./_baseSet"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/last.js": {
+      "bytes": 401,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseGet.js": {
+      "bytes": 616,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_castPath.js",
+          "kind": "require-call",
+          "original": "./_castPath"
+        },
+        {
+          "path": "node_modules/lodash/_toKey.js",
+          "kind": "require-call",
+          "original": "./_toKey"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseSlice.js": {
+      "bytes": 756,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_parent.js": {
+      "bytes": 436,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseGet.js",
+          "kind": "require-call",
+          "original": "./_baseGet"
+        },
+        {
+          "path": "node_modules/lodash/_baseSlice.js",
+          "kind": "require-call",
+          "original": "./_baseSlice"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseUnset.js": {
+      "bytes": 1537,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_castPath.js",
+          "kind": "require-call",
+          "original": "./_castPath"
+        },
+        {
+          "path": "node_modules/lodash/last.js",
+          "kind": "require-call",
+          "original": "./last"
+        },
+        {
+          "path": "node_modules/lodash/_parent.js",
+          "kind": "require-call",
+          "original": "./_parent"
+        },
+        {
+          "path": "node_modules/lodash/_toKey.js",
+          "kind": "require-call",
+          "original": "./_toKey"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/unset.js": {
+      "bytes": 804,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseUnset.js",
+          "kind": "require-call",
+          "original": "./_baseUnset"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_stackClear.js": {
+      "bytes": 254,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_ListCache.js",
+          "kind": "require-call",
+          "original": "./_ListCache"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_stackDelete.js": {
+      "bytes": 405,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_stackGet.js": {
+      "bytes": 271,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_stackHas.js": {
+      "bytes": 323,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_stackSet.js": {
+      "bytes": 853,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_ListCache.js",
+          "kind": "require-call",
+          "original": "./_ListCache"
+        },
+        {
+          "path": "node_modules/lodash/_Map.js",
+          "kind": "require-call",
+          "original": "./_Map"
+        },
+        {
+          "path": "node_modules/lodash/_MapCache.js",
+          "kind": "require-call",
+          "original": "./_MapCache"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_Stack.js": {
+      "bytes": 734,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_ListCache.js",
+          "kind": "require-call",
+          "original": "./_ListCache"
+        },
+        {
+          "path": "node_modules/lodash/_stackClear.js",
+          "kind": "require-call",
+          "original": "./_stackClear"
+        },
+        {
+          "path": "node_modules/lodash/_stackDelete.js",
+          "kind": "require-call",
+          "original": "./_stackDelete"
+        },
+        {
+          "path": "node_modules/lodash/_stackGet.js",
+          "kind": "require-call",
+          "original": "./_stackGet"
+        },
+        {
+          "path": "node_modules/lodash/_stackHas.js",
+          "kind": "require-call",
+          "original": "./_stackHas"
+        },
+        {
+          "path": "node_modules/lodash/_stackSet.js",
+          "kind": "require-call",
+          "original": "./_stackSet"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_arrayEach.js": {
+      "bytes": 537,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_copyObject.js": {
+      "bytes": 1044,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_assignValue.js",
+          "kind": "require-call",
+          "original": "./_assignValue"
+        },
+        {
+          "path": "node_modules/lodash/_baseAssignValue.js",
+          "kind": "require-call",
+          "original": "./_baseAssignValue"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseTimes.js": {
+      "bytes": 504,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseIsArguments.js": {
+      "bytes": 488,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseGetTag.js",
+          "kind": "require-call",
+          "original": "./_baseGetTag"
+        },
+        {
+          "path": "node_modules/lodash/isObjectLike.js",
+          "kind": "require-call",
+          "original": "./isObjectLike"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isArguments.js": {
+      "bytes": 1026,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseIsArguments.js",
+          "kind": "require-call",
+          "original": "./_baseIsArguments"
+        },
+        {
+          "path": "node_modules/lodash/isObjectLike.js",
+          "kind": "require-call",
+          "original": "./isObjectLike"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/stubFalse.js": {
+      "bytes": 280,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isBuffer.js": {
+      "bytes": 1114,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        },
+        {
+          "path": "node_modules/lodash/stubFalse.js",
+          "kind": "require-call",
+          "original": "./stubFalse"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isLength.js": {
+      "bytes": 802,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseIsTypedArray.js": {
+      "bytes": 2222,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseGetTag.js",
+          "kind": "require-call",
+          "original": "./_baseGetTag"
+        },
+        {
+          "path": "node_modules/lodash/isLength.js",
+          "kind": "require-call",
+          "original": "./isLength"
+        },
+        {
+          "path": "node_modules/lodash/isObjectLike.js",
+          "kind": "require-call",
+          "original": "./isObjectLike"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseUnary.js": {
+      "bytes": 332,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_nodeUtil.js": {
+      "bytes": 995,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_freeGlobal.js",
+          "kind": "require-call",
+          "original": "./_freeGlobal"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isTypedArray.js": {
+      "bytes": 695,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseIsTypedArray.js",
+          "kind": "require-call",
+          "original": "./_baseIsTypedArray"
+        },
+        {
+          "path": "node_modules/lodash/_baseUnary.js",
+          "kind": "require-call",
+          "original": "./_baseUnary"
+        },
+        {
+          "path": "node_modules/lodash/_nodeUtil.js",
+          "kind": "require-call",
+          "original": "./_nodeUtil"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_arrayLikeKeys.js": {
+      "bytes": 1778,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseTimes.js",
+          "kind": "require-call",
+          "original": "./_baseTimes"
+        },
+        {
+          "path": "node_modules/lodash/isArguments.js",
+          "kind": "require-call",
+          "original": "./isArguments"
+        },
+        {
+          "path": "node_modules/lodash/isArray.js",
+          "kind": "require-call",
+          "original": "./isArray"
+        },
+        {
+          "path": "node_modules/lodash/isBuffer.js",
+          "kind": "require-call",
+          "original": "./isBuffer"
+        },
+        {
+          "path": "node_modules/lodash/_isIndex.js",
+          "kind": "require-call",
+          "original": "./_isIndex"
+        },
+        {
+          "path": "node_modules/lodash/isTypedArray.js",
+          "kind": "require-call",
+          "original": "./isTypedArray"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_isPrototype.js": {
+      "bytes": 480,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_overArg.js": {
+      "bytes": 382,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_nativeKeys.js": {
+      "bytes": 204,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_overArg.js",
+          "kind": "require-call",
+          "original": "./_overArg"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseKeys.js": {
+      "bytes": 776,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_isPrototype.js",
+          "kind": "require-call",
+          "original": "./_isPrototype"
+        },
+        {
+          "path": "node_modules/lodash/_nativeKeys.js",
+          "kind": "require-call",
+          "original": "./_nativeKeys"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isArrayLike.js": {
+      "bytes": 830,
+      "imports": [
+        {
+          "path": "node_modules/lodash/isFunction.js",
+          "kind": "require-call",
+          "original": "./isFunction"
+        },
+        {
+          "path": "node_modules/lodash/isLength.js",
+          "kind": "require-call",
+          "original": "./isLength"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/keys.js": {
+      "bytes": 884,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_arrayLikeKeys.js",
+          "kind": "require-call",
+          "original": "./_arrayLikeKeys"
+        },
+        {
+          "path": "node_modules/lodash/_baseKeys.js",
+          "kind": "require-call",
+          "original": "./_baseKeys"
+        },
+        {
+          "path": "node_modules/lodash/isArrayLike.js",
+          "kind": "require-call",
+          "original": "./isArrayLike"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseAssign.js": {
+      "bytes": 470,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_copyObject.js",
+          "kind": "require-call",
+          "original": "./_copyObject"
+        },
+        {
+          "path": "node_modules/lodash/keys.js",
+          "kind": "require-call",
+          "original": "./keys"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_nativeKeysIn.js": {
+      "bytes": 490,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseKeysIn.js": {
+      "bytes": 870,
+      "imports": [
+        {
+          "path": "node_modules/lodash/isObject.js",
+          "kind": "require-call",
+          "original": "./isObject"
+        },
+        {
+          "path": "node_modules/lodash/_isPrototype.js",
+          "kind": "require-call",
+          "original": "./_isPrototype"
+        },
+        {
+          "path": "node_modules/lodash/_nativeKeysIn.js",
+          "kind": "require-call",
+          "original": "./_nativeKeysIn"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/keysIn.js": {
+      "bytes": 778,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_arrayLikeKeys.js",
+          "kind": "require-call",
+          "original": "./_arrayLikeKeys"
+        },
+        {
+          "path": "node_modules/lodash/_baseKeysIn.js",
+          "kind": "require-call",
+          "original": "./_baseKeysIn"
+        },
+        {
+          "path": "node_modules/lodash/isArrayLike.js",
+          "kind": "require-call",
+          "original": "./isArrayLike"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseAssignIn.js": {
+      "bytes": 482,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_copyObject.js",
+          "kind": "require-call",
+          "original": "./_copyObject"
+        },
+        {
+          "path": "node_modules/lodash/keysIn.js",
+          "kind": "require-call",
+          "original": "./keysIn"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_cloneBuffer.js": {
+      "bytes": 1056,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_copyArray.js": {
+      "bytes": 454,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_arrayFilter.js": {
+      "bytes": 632,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/stubArray.js": {
+      "bytes": 390,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getSymbols.js": {
+      "bytes": 886,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_arrayFilter.js",
+          "kind": "require-call",
+          "original": "./_arrayFilter"
+        },
+        {
+          "path": "node_modules/lodash/stubArray.js",
+          "kind": "require-call",
+          "original": "./stubArray"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_copySymbols.js": {
+      "bytes": 446,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_copyObject.js",
+          "kind": "require-call",
+          "original": "./_copyObject"
+        },
+        {
+          "path": "node_modules/lodash/_getSymbols.js",
+          "kind": "require-call",
+          "original": "./_getSymbols"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_arrayPush.js": {
+      "bytes": 437,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getPrototype.js": {
+      "bytes": 163,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_overArg.js",
+          "kind": "require-call",
+          "original": "./_overArg"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getSymbolsIn.js": {
+      "bytes": 754,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_arrayPush.js",
+          "kind": "require-call",
+          "original": "./_arrayPush"
+        },
+        {
+          "path": "node_modules/lodash/_getPrototype.js",
+          "kind": "require-call",
+          "original": "./_getPrototype"
+        },
+        {
+          "path": "node_modules/lodash/_getSymbols.js",
+          "kind": "require-call",
+          "original": "./_getSymbols"
+        },
+        {
+          "path": "node_modules/lodash/stubArray.js",
+          "kind": "require-call",
+          "original": "./stubArray"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_copySymbolsIn.js": {
+      "bytes": 470,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_copyObject.js",
+          "kind": "require-call",
+          "original": "./_copyObject"
+        },
+        {
+          "path": "node_modules/lodash/_getSymbolsIn.js",
+          "kind": "require-call",
+          "original": "./_getSymbolsIn"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseGetAllKeys.js": {
+      "bytes": 739,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_arrayPush.js",
+          "kind": "require-call",
+          "original": "./_arrayPush"
+        },
+        {
+          "path": "node_modules/lodash/isArray.js",
+          "kind": "require-call",
+          "original": "./isArray"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getAllKeys.js": {
+      "bytes": 455,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseGetAllKeys.js",
+          "kind": "require-call",
+          "original": "./_baseGetAllKeys"
+        },
+        {
+          "path": "node_modules/lodash/_getSymbols.js",
+          "kind": "require-call",
+          "original": "./_getSymbols"
+        },
+        {
+          "path": "node_modules/lodash/keys.js",
+          "kind": "require-call",
+          "original": "./keys"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getAllKeysIn.js": {
+      "bytes": 488,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseGetAllKeys.js",
+          "kind": "require-call",
+          "original": "./_baseGetAllKeys"
+        },
+        {
+          "path": "node_modules/lodash/_getSymbolsIn.js",
+          "kind": "require-call",
+          "original": "./_getSymbolsIn"
+        },
+        {
+          "path": "node_modules/lodash/keysIn.js",
+          "kind": "require-call",
+          "original": "./keysIn"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_DataView.js": {
+      "bytes": 210,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getNative.js",
+          "kind": "require-call",
+          "original": "./_getNative"
+        },
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_Promise.js": {
+      "bytes": 207,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getNative.js",
+          "kind": "require-call",
+          "original": "./_getNative"
+        },
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_Set.js": {
+      "bytes": 195,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getNative.js",
+          "kind": "require-call",
+          "original": "./_getNative"
+        },
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_WeakMap.js": {
+      "bytes": 207,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getNative.js",
+          "kind": "require-call",
+          "original": "./_getNative"
+        },
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_getTag.js": {
+      "bytes": 1838,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_DataView.js",
+          "kind": "require-call",
+          "original": "./_DataView"
+        },
+        {
+          "path": "node_modules/lodash/_Map.js",
+          "kind": "require-call",
+          "original": "./_Map"
+        },
+        {
+          "path": "node_modules/lodash/_Promise.js",
+          "kind": "require-call",
+          "original": "./_Promise"
+        },
+        {
+          "path": "node_modules/lodash/_Set.js",
+          "kind": "require-call",
+          "original": "./_Set"
+        },
+        {
+          "path": "node_modules/lodash/_WeakMap.js",
+          "kind": "require-call",
+          "original": "./_WeakMap"
+        },
+        {
+          "path": "node_modules/lodash/_baseGetTag.js",
+          "kind": "require-call",
+          "original": "./_baseGetTag"
+        },
+        {
+          "path": "node_modules/lodash/_toSource.js",
+          "kind": "require-call",
+          "original": "./_toSource"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_initCloneArray.js": {
+      "bytes": 692,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_Uint8Array.js": {
+      "bytes": 130,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_root.js",
+          "kind": "require-call",
+          "original": "./_root"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_cloneArrayBuffer.js": {
+      "bytes": 449,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_Uint8Array.js",
+          "kind": "require-call",
+          "original": "./_Uint8Array"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_cloneDataView.js": {
+      "bytes": 507,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_cloneArrayBuffer.js",
+          "kind": "require-call",
+          "original": "./_cloneArrayBuffer"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_cloneRegExp.js": {
+      "bytes": 439,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_cloneSymbol.js": {
+      "bytes": 524,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_Symbol.js",
+          "kind": "require-call",
+          "original": "./_Symbol"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_cloneTypedArray.js": {
+      "bytes": 527,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_cloneArrayBuffer.js",
+          "kind": "require-call",
+          "original": "./_cloneArrayBuffer"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_initCloneByTag.js": {
+      "bytes": 2261,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_cloneArrayBuffer.js",
+          "kind": "require-call",
+          "original": "./_cloneArrayBuffer"
+        },
+        {
+          "path": "node_modules/lodash/_cloneDataView.js",
+          "kind": "require-call",
+          "original": "./_cloneDataView"
+        },
+        {
+          "path": "node_modules/lodash/_cloneRegExp.js",
+          "kind": "require-call",
+          "original": "./_cloneRegExp"
+        },
+        {
+          "path": "node_modules/lodash/_cloneSymbol.js",
+          "kind": "require-call",
+          "original": "./_cloneSymbol"
+        },
+        {
+          "path": "node_modules/lodash/_cloneTypedArray.js",
+          "kind": "require-call",
+          "original": "./_cloneTypedArray"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseCreate.js": {
+      "bytes": 686,
+      "imports": [
+        {
+          "path": "node_modules/lodash/isObject.js",
+          "kind": "require-call",
+          "original": "./isObject"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_initCloneObject.js": {
+      "bytes": 486,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseCreate.js",
+          "kind": "require-call",
+          "original": "./_baseCreate"
+        },
+        {
+          "path": "node_modules/lodash/_getPrototype.js",
+          "kind": "require-call",
+          "original": "./_getPrototype"
+        },
+        {
+          "path": "node_modules/lodash/_isPrototype.js",
+          "kind": "require-call",
+          "original": "./_isPrototype"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseIsMap.js": {
+      "bytes": 478,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getTag.js",
+          "kind": "require-call",
+          "original": "./_getTag"
+        },
+        {
+          "path": "node_modules/lodash/isObjectLike.js",
+          "kind": "require-call",
+          "original": "./isObjectLike"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isMap.js": {
+      "bytes": 613,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseIsMap.js",
+          "kind": "require-call",
+          "original": "./_baseIsMap"
+        },
+        {
+          "path": "node_modules/lodash/_baseUnary.js",
+          "kind": "require-call",
+          "original": "./_baseUnary"
+        },
+        {
+          "path": "node_modules/lodash/_nodeUtil.js",
+          "kind": "require-call",
+          "original": "./_nodeUtil"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseIsSet.js": {
+      "bytes": 478,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_getTag.js",
+          "kind": "require-call",
+          "original": "./_getTag"
+        },
+        {
+          "path": "node_modules/lodash/isObjectLike.js",
+          "kind": "require-call",
+          "original": "./isObjectLike"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/isSet.js": {
+      "bytes": 613,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseIsSet.js",
+          "kind": "require-call",
+          "original": "./_baseIsSet"
+        },
+        {
+          "path": "node_modules/lodash/_baseUnary.js",
+          "kind": "require-call",
+          "original": "./_baseUnary"
+        },
+        {
+          "path": "node_modules/lodash/_nodeUtil.js",
+          "kind": "require-call",
+          "original": "./_nodeUtil"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/_baseClone.js": {
+      "bytes": 5609,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_Stack.js",
+          "kind": "require-call",
+          "original": "./_Stack"
+        },
+        {
+          "path": "node_modules/lodash/_arrayEach.js",
+          "kind": "require-call",
+          "original": "./_arrayEach"
+        },
+        {
+          "path": "node_modules/lodash/_assignValue.js",
+          "kind": "require-call",
+          "original": "./_assignValue"
+        },
+        {
+          "path": "node_modules/lodash/_baseAssign.js",
+          "kind": "require-call",
+          "original": "./_baseAssign"
+        },
+        {
+          "path": "node_modules/lodash/_baseAssignIn.js",
+          "kind": "require-call",
+          "original": "./_baseAssignIn"
+        },
+        {
+          "path": "node_modules/lodash/_cloneBuffer.js",
+          "kind": "require-call",
+          "original": "./_cloneBuffer"
+        },
+        {
+          "path": "node_modules/lodash/_copyArray.js",
+          "kind": "require-call",
+          "original": "./_copyArray"
+        },
+        {
+          "path": "node_modules/lodash/_copySymbols.js",
+          "kind": "require-call",
+          "original": "./_copySymbols"
+        },
+        {
+          "path": "node_modules/lodash/_copySymbolsIn.js",
+          "kind": "require-call",
+          "original": "./_copySymbolsIn"
+        },
+        {
+          "path": "node_modules/lodash/_getAllKeys.js",
+          "kind": "require-call",
+          "original": "./_getAllKeys"
+        },
+        {
+          "path": "node_modules/lodash/_getAllKeysIn.js",
+          "kind": "require-call",
+          "original": "./_getAllKeysIn"
+        },
+        {
+          "path": "node_modules/lodash/_getTag.js",
+          "kind": "require-call",
+          "original": "./_getTag"
+        },
+        {
+          "path": "node_modules/lodash/_initCloneArray.js",
+          "kind": "require-call",
+          "original": "./_initCloneArray"
+        },
+        {
+          "path": "node_modules/lodash/_initCloneByTag.js",
+          "kind": "require-call",
+          "original": "./_initCloneByTag"
+        },
+        {
+          "path": "node_modules/lodash/_initCloneObject.js",
+          "kind": "require-call",
+          "original": "./_initCloneObject"
+        },
+        {
+          "path": "node_modules/lodash/isArray.js",
+          "kind": "require-call",
+          "original": "./isArray"
+        },
+        {
+          "path": "node_modules/lodash/isBuffer.js",
+          "kind": "require-call",
+          "original": "./isBuffer"
+        },
+        {
+          "path": "node_modules/lodash/isMap.js",
+          "kind": "require-call",
+          "original": "./isMap"
+        },
+        {
+          "path": "node_modules/lodash/isObject.js",
+          "kind": "require-call",
+          "original": "./isObject"
+        },
+        {
+          "path": "node_modules/lodash/isSet.js",
+          "kind": "require-call",
+          "original": "./isSet"
+        },
+        {
+          "path": "node_modules/lodash/keys.js",
+          "kind": "require-call",
+          "original": "./keys"
+        },
+        {
+          "path": "node_modules/lodash/keysIn.js",
+          "kind": "require-call",
+          "original": "./keysIn"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/lodash/cloneDeep.js": {
+      "bytes": 679,
+      "imports": [
+        {
+          "path": "node_modules/lodash/_baseClone.js",
+          "kind": "require-call",
+          "original": "./_baseClone"
+        }
+      ],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/realtime/dist/esm/message.js": {
+      "bytes": 1359,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/realtime/dist/esm/listener.js": {
+      "bytes": 2351,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/realtime/dist/esm/snapshot.js": {
+      "bytes": 4872,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/realtime/dist/esm/error.js": {
+      "bytes": 12479,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/realtime/dist/esm/utils.js": {
+      "bytes": 679,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/realtime/dist/esm/virtual-websocket-client.js": {
+      "bytes": 125530,
+      "imports": [
+        {
+          "path": "node_modules/lodash/set.js",
+          "kind": "import-statement",
+          "original": "lodash/set"
+        },
+        {
+          "path": "node_modules/lodash/unset.js",
+          "kind": "import-statement",
+          "original": "lodash/unset"
+        },
+        {
+          "path": "node_modules/lodash/cloneDeep.js",
+          "kind": "import-statement",
+          "original": "lodash/cloneDeep"
+        },
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/message.js",
+          "kind": "import-statement",
+          "original": "./message"
+        },
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/listener.js",
+          "kind": "import-statement",
+          "original": "./listener"
+        },
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/snapshot.js",
+          "kind": "import-statement",
+          "original": "./snapshot"
+        },
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/error.js",
+          "kind": "import-statement",
+          "original": "./error"
+        },
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "./utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/realtime/dist/esm/ws-event.js": {
+      "bytes": 17263,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/error.js",
+          "kind": "import-statement",
+          "original": "./error"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/realtime/dist/esm/common.js": {
+      "bytes": 1243,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/realtime/dist/esm/websocket-client.js": {
+      "bytes": 94793,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/virtual-websocket-client.js",
+          "kind": "import-statement",
+          "original": "./virtual-websocket-client"
+        },
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/message.js",
+          "kind": "import-statement",
+          "original": "./message"
+        },
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/ws-event.js",
+          "kind": "import-statement",
+          "original": "./ws-event"
+        },
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/error.js",
+          "kind": "import-statement",
+          "original": "./error"
+        },
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/common.js",
+          "kind": "import-statement",
+          "original": "./common"
+        },
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "./utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/realtime/dist/esm/index.js": {
+      "bytes": 3289,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/websocket-client.js",
+          "kind": "import-statement",
+          "original": "./websocket-client"
+        },
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/common.js",
+          "kind": "import-statement",
+          "original": "./common"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/analytics/dist/esm/index.js": {
+      "bytes": 13732,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/wx-cloud-client-sdk/lib/wxCloudClientSDK.umd.js": {
+      "bytes": 66410,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/model/dist/esm/index.js": {
+      "bytes": 13044,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/wx-cloud-client-sdk/lib/wxCloudClientSDK.umd.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/wx-cloud-client-sdk"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        },
+        {
+          "path": "node_modules/@cloudbase/wx-cloud-client-sdk/lib/wxCloudClientSDK.umd.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/wx-cloud-client-sdk"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@mattiasbuelens/web-streams-adapter/dist/web-streams-adapter.mjs": {
+      "bytes": 19790,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/eventsource_parser/parse.js": {
+      "bytes": 16069,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/eventsource_parser/index.js": {
+      "bytes": 554,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/eventsource_parser/parse.js",
+          "kind": "import-statement",
+          "original": "./parse"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/text-encoding-shim/index.js": {
+      "bytes": 2619,
+      "imports": [],
+      "format": "cjs"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/utils.js": {
+      "bytes": 22992,
+      "imports": [
+        {
+          "path": "node_modules/web-streams-polyfill/dist/ponyfill.mjs",
+          "kind": "import-statement",
+          "original": "web-streams-polyfill"
+        },
+        {
+          "path": "node_modules/@mattiasbuelens/web-streams-adapter/dist/web-streams-adapter.mjs",
+          "kind": "import-statement",
+          "original": "@mattiasbuelens/web-streams-adapter"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/eventsource_parser/index.js",
+          "kind": "import-statement",
+          "original": "./eventsource_parser"
+        },
+        {
+          "path": "node_modules/text-encoding-shim/index.js",
+          "kind": "import-statement",
+          "original": "text-encoding-shim"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/bot/index.js": {
+      "bytes": 37725,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/ZhiPu/index.js": {
+      "bytes": 14673,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/HunYuan/util.js": {
+      "bytes": 7540,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/HunYuanBeta/index.js": {
+      "bytes": 12825,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/HunYuan/util.js",
+          "kind": "import-statement",
+          "original": "../HunYuan/util"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/HunYuan/index.js": {
+      "bytes": 13747,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/HunYuan/util.js",
+          "kind": "import-statement",
+          "original": "./util"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/Ark/index.js": {
+      "bytes": 13478,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/DashScope/index.js": {
+      "bytes": 13839,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/Yi/index.js": {
+      "bytes": 14853,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/Moonshot/index.js": {
+      "bytes": 13682,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/HunYuanExp/index.js": {
+      "bytes": 12220,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/HunYuan/util.js",
+          "kind": "import-statement",
+          "original": "../HunYuan/util"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/HunYuanOpen/index.js": {
+      "bytes": 12821,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/HunYuan/util.js",
+          "kind": "import-statement",
+          "original": "../HunYuan/util"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/DeepSeek/index.js": {
+      "bytes": 12360,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/Default/index.js": {
+      "bytes": 11462,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/image-model.js": {
+      "bytes": 8809,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/model.js": {
+      "bytes": 63091,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "../utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/models/index.js": {
+      "bytes": 4580,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/ZhiPu/index.js",
+          "kind": "import-statement",
+          "original": "./ZhiPu/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/HunYuanBeta/index.js",
+          "kind": "import-statement",
+          "original": "./HunYuanBeta/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/HunYuan/index.js",
+          "kind": "import-statement",
+          "original": "./HunYuan/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/Ark/index.js",
+          "kind": "import-statement",
+          "original": "./Ark/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/DashScope/index.js",
+          "kind": "import-statement",
+          "original": "./DashScope/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/Yi/index.js",
+          "kind": "import-statement",
+          "original": "./Yi/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/Moonshot/index.js",
+          "kind": "import-statement",
+          "original": "./Moonshot/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/HunYuanExp/index.js",
+          "kind": "import-statement",
+          "original": "./HunYuanExp/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/HunYuanOpen/index.js",
+          "kind": "import-statement",
+          "original": "./HunYuanOpen/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/DeepSeek/index.js",
+          "kind": "import-statement",
+          "original": "./DeepSeek"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/Default/index.js",
+          "kind": "import-statement",
+          "original": "./Default"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/image-model.js",
+          "kind": "import-statement",
+          "original": "./image-model"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/model.js",
+          "kind": "import-statement",
+          "original": "./model"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/AI.js": {
+      "bytes": 25886,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/bot/index.js",
+          "kind": "import-statement",
+          "original": "./bot"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/index.js",
+          "kind": "import-statement",
+          "original": "./models"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "./utils"
+        },
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/type.js": {
+      "bytes": 12812,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/ai/dist/esm/index.js": {
+      "bytes": 16956,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/AI.js",
+          "kind": "import-statement",
+          "original": "./AI"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/bot/index.js",
+          "kind": "import-statement",
+          "original": "./bot"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/models/index.js",
+          "kind": "import-statement",
+          "original": "./models"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/utils.js",
+          "kind": "import-statement",
+          "original": "./utils"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/type.js",
+          "kind": "import-statement",
+          "original": "./type"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/mysql/dist/esm/index.js": {
+      "bytes": 14322,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/wx-cloud-client-sdk/lib/wxCloudClientSDK.umd.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/wx-cloud-client-sdk"
+        },
+        {
+          "path": "node_modules/@cloudbase/wx-cloud-client-sdk/lib/wxCloudClientSDK.umd.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/wx-cloud-client-sdk"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/apis/dist/esm/callApis.js": {
+      "bytes": 18022,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/utilities/dist/cjs/constants/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/utilities/dist/cjs/constants"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/apis/dist/esm/type.js": {
+      "bytes": 801,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/apis/dist/esm/index.js": {
+      "bytes": 3145,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/apis/dist/esm/callApis.js",
+          "kind": "import-statement",
+          "original": "./callApis"
+        },
+        {
+          "path": "node_modules/@cloudbase/apis/dist/esm/type.js",
+          "kind": "import-statement",
+          "original": "./type"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/constant.js": {
+      "bytes": 2045,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/utils/symbol.js": {
+      "bytes": 1992,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/helper/symbol.js": {
+      "bytes": 976,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/symbol.js",
+          "kind": "import-statement",
+          "original": "../utils/symbol"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/symbol.js",
+          "kind": "import-statement",
+          "original": "../utils/symbol"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/serverDate/index.js": {
+      "bytes": 734,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/util.js": {
+      "bytes": 5509,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/constant.js",
+          "kind": "import-statement",
+          "original": "./constant"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/index.js",
+          "kind": "import-statement",
+          "original": "./geo/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serverDate/index.js",
+          "kind": "import-statement",
+          "original": "./serverDate/index"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/validate.js": {
+      "bytes": 1902,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/constant.js",
+          "kind": "import-statement",
+          "original": "./constant"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/util.js",
+          "kind": "import-statement",
+          "original": "./util"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/utils/type.js": {
+      "bytes": 1116,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/symbol.js",
+          "kind": "import-statement",
+          "original": "./symbol"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/geo/point.js": {
+      "bytes": 1475,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/validate.js",
+          "kind": "import-statement",
+          "original": "../validate"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/type.js",
+          "kind": "import-statement",
+          "original": "../utils/type"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/geo/lineString.js": {
+      "bytes": 3032,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/point.js",
+          "kind": "import-statement",
+          "original": "./point"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/type.js",
+          "kind": "import-statement",
+          "original": "../utils/type"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/geo/polygon.js": {
+      "bytes": 4057,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/type.js",
+          "kind": "import-statement",
+          "original": "../utils/type"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/lineString.js",
+          "kind": "import-statement",
+          "original": "./lineString"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/geo/multiPoint.js": {
+      "bytes": 2715,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/point.js",
+          "kind": "import-statement",
+          "original": "./point"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/type.js",
+          "kind": "import-statement",
+          "original": "../utils/type"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/geo/multiLineString.js": {
+      "bytes": 3576,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/type.js",
+          "kind": "import-statement",
+          "original": "../utils/type"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/lineString.js",
+          "kind": "import-statement",
+          "original": "./lineString"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/geo/multiPolygon.js": {
+      "bytes": 4917,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/type.js",
+          "kind": "import-statement",
+          "original": "../utils/type"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/polygon.js",
+          "kind": "import-statement",
+          "original": "./polygon"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/geo/index.js": {
+      "bytes": 179,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/point.js",
+          "kind": "import-statement",
+          "original": "./point"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/lineString.js",
+          "kind": "import-statement",
+          "original": "./lineString"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/polygon.js",
+          "kind": "import-statement",
+          "original": "./polygon"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/multiPoint.js",
+          "kind": "import-statement",
+          "original": "./multiPoint"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/multiLineString.js",
+          "kind": "import-statement",
+          "original": "./multiLineString"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/multiPolygon.js",
+          "kind": "import-statement",
+          "original": "./multiPolygon"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/lib/util.js": {
+      "bytes": 794,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/commands/update.js": {
+      "bytes": 1948,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/commands/logic.js": {
+      "bytes": 3360,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/query.js",
+          "kind": "import-statement",
+          "original": "./query"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/commands/query.js": {
+      "bytes": 7015,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/logic.js",
+          "kind": "import-statement",
+          "original": "./logic"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/index.js",
+          "kind": "import-statement",
+          "original": "../geo/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/type.js",
+          "kind": "import-statement",
+          "original": "../utils/type"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/operator-map.js": {
+      "bytes": 756,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/query.js",
+          "kind": "import-statement",
+          "original": "./commands/query"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/logic.js",
+          "kind": "import-statement",
+          "original": "./commands/logic"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/update.js",
+          "kind": "import-statement",
+          "original": "./commands/update"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/serializer/datatype.js": {
+      "bytes": 4107,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/type.js",
+          "kind": "import-statement",
+          "original": "../utils/type"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/index.js",
+          "kind": "import-statement",
+          "original": "../geo/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serverDate/index.js",
+          "kind": "import-statement",
+          "original": "../serverDate/index"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/serializer/common.js": {
+      "bytes": 4534,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/type.js",
+          "kind": "import-statement",
+          "original": "../utils/type"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serializer/datatype.js",
+          "kind": "import-statement",
+          "original": "./datatype"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/serializer/update.js": {
+      "bytes": 5275,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/update.js",
+          "kind": "import-statement",
+          "original": "../commands/update"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/type.js",
+          "kind": "import-statement",
+          "original": "../utils/type"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/operator-map.js",
+          "kind": "import-statement",
+          "original": "../operator-map"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serializer/common.js",
+          "kind": "import-statement",
+          "original": "./common"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/utils/utils.js": {
+      "bytes": 968,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "../"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/document.js": {
+      "bytes": 7936,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/lib/util.js",
+          "kind": "import-statement",
+          "original": "./lib/util"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "./index"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/util.js",
+          "kind": "import-statement",
+          "original": "./util"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serializer/update.js",
+          "kind": "import-statement",
+          "original": "./serializer/update"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serializer/datatype.js",
+          "kind": "import-statement",
+          "original": "./serializer/datatype"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/update.js",
+          "kind": "import-statement",
+          "original": "./commands/update"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/constant.js",
+          "kind": "import-statement",
+          "original": "./constant"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/utils.js",
+          "kind": "import-statement",
+          "original": "./utils/utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/serializer/query.js": {
+      "bytes": 9070,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/query.js",
+          "kind": "import-statement",
+          "original": "../commands/query"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/logic.js",
+          "kind": "import-statement",
+          "original": "../commands/logic"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/type.js",
+          "kind": "import-statement",
+          "original": "../utils/type"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/operator-map.js",
+          "kind": "import-statement",
+          "original": "../operator-map"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serializer/common.js",
+          "kind": "import-statement",
+          "original": "./common"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/query.js": {
+      "bytes": 8887,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/lib/util.js",
+          "kind": "import-statement",
+          "original": "./lib/util"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/constant.js",
+          "kind": "import-statement",
+          "original": "./constant"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "./index"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/validate.js",
+          "kind": "import-statement",
+          "original": "./validate"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/util.js",
+          "kind": "import-statement",
+          "original": "./util"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serializer/query.js",
+          "kind": "import-statement",
+          "original": "./serializer/query"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serializer/update.js",
+          "kind": "import-statement",
+          "original": "./serializer/update"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/constant.js",
+          "kind": "import-statement",
+          "original": "./constant"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/utils.js",
+          "kind": "import-statement",
+          "original": "./utils/utils"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/bson/lib/bson.mjs": {
+      "bytes": 182870,
+      "imports": [
+        {
+          "path": "<runtime>",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/aggregate.js": {
+      "bytes": 6888,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "./index"
+        },
+        {
+          "path": "node_modules/bson/lib/bson.mjs",
+          "kind": "import-statement",
+          "original": "bson"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serializer/query.js",
+          "kind": "import-statement",
+          "original": "./serializer/query"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/index.js",
+          "kind": "import-statement",
+          "original": "./geo"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/collection.js": {
+      "bytes": 1947,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/document.js",
+          "kind": "import-statement",
+          "original": "./document"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/query.js",
+          "kind": "import-statement",
+          "original": "./query"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/aggregate.js",
+          "kind": "import-statement",
+          "original": "./aggregate"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/command.js": {
+      "bytes": 15206,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/query.js",
+          "kind": "import-statement",
+          "original": "./commands/query"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/logic.js",
+          "kind": "import-statement",
+          "original": "./commands/logic"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/update.js",
+          "kind": "import-statement",
+          "original": "./commands/update"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/utils/type.js",
+          "kind": "import-statement",
+          "original": "./utils/type"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/aggregate.js",
+          "kind": "import-statement",
+          "original": "./aggregate"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/regexp/index.js": {
+      "bytes": 783,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/helper/symbol.js",
+          "kind": "import-statement",
+          "original": "../helper/symbol"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/const/code.js": {
+      "bytes": 838,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/transaction/document.js": {
+      "bytes": 9457,
+      "imports": [
+        {
+          "path": "node_modules/bson/lib/bson.mjs",
+          "kind": "import-statement",
+          "original": "bson"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/const/code.js",
+          "kind": "import-statement",
+          "original": "../const/code"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serializer/update.js",
+          "kind": "import-statement",
+          "original": "../serializer/update"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serializer/datatype.js",
+          "kind": "import-statement",
+          "original": "../serializer/datatype"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/util.js",
+          "kind": "import-statement",
+          "original": "../util"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/transaction/query.js": {
+      "bytes": 183,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/transaction/collection.js": {
+      "bytes": 1896,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/transaction/document.js",
+          "kind": "import-statement",
+          "original": "./document"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/transaction/query.js",
+          "kind": "import-statement",
+          "original": "./query"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/transaction/index.js": {
+      "bytes": 9264,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "../index"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/transaction/collection.js",
+          "kind": "import-statement",
+          "original": "./collection"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/const/code.js",
+          "kind": "import-statement",
+          "original": "../const/code"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/database/dist/esm/index.js": {
+      "bytes": 2021,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/geo/index.js",
+          "kind": "import-statement",
+          "original": "./geo/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/collection.js",
+          "kind": "import-statement",
+          "original": "./collection"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/command.js",
+          "kind": "import-statement",
+          "original": "./command"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/serverDate/index.js",
+          "kind": "import-statement",
+          "original": "./serverDate/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/regexp/index.js",
+          "kind": "import-statement",
+          "original": "./regexp/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/transaction/index.js",
+          "kind": "import-statement",
+          "original": "./transaction/index"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/logic.js",
+          "kind": "import-statement",
+          "original": "./commands/logic"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/query.js",
+          "kind": "import-statement",
+          "original": "./commands/query"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/commands/update.js",
+          "kind": "import-statement",
+          "original": "./commands/update"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/query.js",
+          "kind": "import-statement",
+          "original": "./query"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/collection.js",
+          "kind": "import-statement",
+          "original": "./collection"
+        },
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/document.js",
+          "kind": "import-statement",
+          "original": "./document"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/js-sdk/database/dist/index.esm.js": {
+      "bytes": 4766,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/database/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/database"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@cloudbase/js-sdk/dist/index.esm.js": {
+      "bytes": 4624,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/app/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/app"
+        },
+        {
+          "path": "node_modules/@cloudbase/auth/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/auth"
+        },
+        {
+          "path": "node_modules/@cloudbase/functions/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/functions"
+        },
+        {
+          "path": "node_modules/@cloudbase/storage/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/storage"
+        },
+        {
+          "path": "node_modules/@cloudbase/realtime/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/realtime"
+        },
+        {
+          "path": "node_modules/@cloudbase/analytics/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/analytics"
+        },
+        {
+          "path": "node_modules/@cloudbase/model/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/model"
+        },
+        {
+          "path": "node_modules/@cloudbase/ai/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/ai"
+        },
+        {
+          "path": "node_modules/@cloudbase/cloudrun/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/cloudrun"
+        },
+        {
+          "path": "node_modules/@cloudbase/mysql/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/mysql"
+        },
+        {
+          "path": "node_modules/@cloudbase/apis/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/apis"
+        },
+        {
+          "path": "node_modules/@cloudbase/js-sdk/database/dist/index.esm.js",
+          "kind": "import-statement",
+          "original": "./../database"
+        }
+      ],
+      "format": "esm"
+    },
+    "entry.js": {
+      "bytes": 73,
+      "imports": [
+        {
+          "path": "node_modules/@cloudbase/js-sdk/dist/index.esm.js",
+          "kind": "import-statement",
+          "original": "@cloudbase/js-sdk"
+        }
+      ],
+      "format": "esm"
+    }
+  },
+  "outputs": {
+    "cloudbase-3.0.1.js": {
+      "imports": [],
+      "exports": [],
+      "entryPoint": "entry.js",
+      "inputs": {
+        "node_modules/@cloudbase/adapter-interface/dist/cmjs/types.js": {
+          "bytesInOutput": 330
+        },
+        "node_modules/@cloudbase/adapter-interface/dist/cmjs/utils.js": {
+          "bytesInOutput": 280
+        },
+        "node_modules/@cloudbase/adapter-interface/dist/cmjs/index.js": {
+          "bytesInOutput": 162
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/utils/index.js": {
+          "bytesInOutput": 753
+        },
+        "node_modules/@cloudbase/utilities/dist/cjs/constants/common.js": {
+          "bytesInOutput": 512
+        },
+        "node_modules/@cloudbase/utilities/dist/cjs/constants/errors.js": {
+          "bytesInOutput": 300
+        },
+        "node_modules/@cloudbase/utilities/dist/cjs/constants/index.js": {
+          "bytesInOutput": 598
+        },
+        "node_modules/@cloudbase/utilities/dist/cjs/libs/util.js": {
+          "bytesInOutput": 5196
+        },
+        "node_modules/@cloudbase/utilities/dist/cjs/libs/events.js": {
+          "bytesInOutput": 2106
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/utils/encryptlong/index.js": {
+          "bytesInOutput": 35891
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/utils/encrypt.js": {
+          "bytesInOutput": 283
+        },
+        "node_modules/@cloudbase/utilities/dist/cjs/helpers/decorators.js": {
+          "bytesInOutput": 4411
+        },
+        "node_modules/@cloudbase/utilities/dist/cjs/helpers/index.js": {
+          "bytesInOutput": 529
+        },
+        "node_modules/@cloudbase/utilities/dist/cjs/libs/cache.js": {
+          "bytesInOutput": 5656
+        },
+        "node_modules/@cloudbase/utilities/dist/cjs/adapters/platforms/web.js": {
+          "bytesInOutput": 6457
+        },
+        "node_modules/@cloudbase/utilities/dist/cjs/adapters/index.js": {
+          "bytesInOutput": 1405
+        },
+        "node_modules/lodash/_freeGlobal.js": {
+          "bytesInOutput": 106
+        },
+        "node_modules/lodash/_root.js": {
+          "bytesInOutput": 143
+        },
+        "node_modules/lodash/_Symbol.js": {
+          "bytesInOutput": 60
+        },
+        "node_modules/lodash/_getRawTag.js": {
+          "bytesInOutput": 261
+        },
+        "node_modules/lodash/_objectToString.js": {
+          "bytesInOutput": 107
+        },
+        "node_modules/lodash/_baseGetTag.js": {
+          "bytesInOutput": 213
+        },
+        "node_modules/lodash/isObject.js": {
+          "bytesInOutput": 110
+        },
+        "node_modules/lodash/isFunction.js": {
+          "bytesInOutput": 238
+        },
+        "node_modules/lodash/_coreJsData.js": {
+          "bytesInOutput": 75
+        },
+        "node_modules/lodash/_isMasked.js": {
+          "bytesInOutput": 187
+        },
+        "node_modules/lodash/_toSource.js": {
+          "bytesInOutput": 165
+        },
+        "node_modules/lodash/_baseIsNative.js": {
+          "bytesInOutput": 411
+        },
+        "node_modules/lodash/_getValue.js": {
+          "bytesInOutput": 66
+        },
+        "node_modules/lodash/_getNative.js": {
+          "bytesInOutput": 108
+        },
+        "node_modules/lodash/_defineProperty.js": {
+          "bytesInOutput": 133
+        },
+        "node_modules/lodash/_baseAssignValue.js": {
+          "bytesInOutput": 152
+        },
+        "node_modules/lodash/eq.js": {
+          "bytesInOutput": 79
+        },
+        "node_modules/lodash/_assignValue.js": {
+          "bytesInOutput": 187
+        },
+        "node_modules/lodash/isArray.js": {
+          "bytesInOutput": 56
+        },
+        "node_modules/lodash/isObjectLike.js": {
+          "bytesInOutput": 85
+        },
+        "node_modules/lodash/isSymbol.js": {
+          "bytesInOutput": 135
+        },
+        "node_modules/lodash/_isKey.js": {
+          "bytesInOutput": 284
+        },
+        "node_modules/lodash/_nativeCreate.js": {
+          "bytesInOutput": 70
+        },
+        "node_modules/lodash/_hashClear.js": {
+          "bytesInOutput": 102
+        },
+        "node_modules/lodash/_hashDelete.js": {
+          "bytesInOutput": 119
+        },
+        "node_modules/lodash/_hashGet.js": {
+          "bytesInOutput": 227
+        },
+        "node_modules/lodash/_hashHas.js": {
+          "bytesInOutput": 160
+        },
+        "node_modules/lodash/_hashSet.js": {
+          "bytesInOutput": 179
+        },
+        "node_modules/lodash/_Hash.js": {
+          "bytesInOutput": 286
+        },
+        "node_modules/lodash/_listCacheClear.js": {
+          "bytesInOutput": 78
+        },
+        "node_modules/lodash/_assocIndexOf.js": {
+          "bytesInOutput": 123
+        },
+        "node_modules/lodash/_listCacheDelete.js": {
+          "bytesInOutput": 207
+        },
+        "node_modules/lodash/_listCacheGet.js": {
+          "bytesInOutput": 118
+        },
+        "node_modules/lodash/_listCacheHas.js": {
+          "bytesInOutput": 92
+        },
+        "node_modules/lodash/_listCacheSet.js": {
+          "bytesInOutput": 148
+        },
+        "node_modules/lodash/_ListCache.js": {
+          "bytesInOutput": 286
+        },
+        "node_modules/lodash/_Map.js": {
+          "bytesInOutput": 71
+        },
+        "node_modules/lodash/_mapCacheClear.js": {
+          "bytesInOutput": 147
+        },
+        "node_modules/lodash/_isKeyable.js": {
+          "bytesInOutput": 149
+        },
+        "node_modules/lodash/_getMapData.js": {
+          "bytesInOutput": 138
+        },
+        "node_modules/lodash/_mapCacheDelete.js": {
+          "bytesInOutput": 115
+        },
+        "node_modules/lodash/_mapCacheGet.js": {
+          "bytesInOutput": 87
+        },
+        "node_modules/lodash/_mapCacheHas.js": {
+          "bytesInOutput": 87
+        },
+        "node_modules/lodash/_mapCacheSet.js": {
+          "bytesInOutput": 138
+        },
+        "node_modules/lodash/_MapCache.js": {
+          "bytesInOutput": 286
+        },
+        "node_modules/lodash/memoize.js": {
+          "bytesInOutput": 365
+        },
+        "node_modules/lodash/_memoizeCapped.js": {
+          "bytesInOutput": 145
+        },
+        "node_modules/lodash/_stringToPath.js": {
+          "bytesInOutput": 301
+        },
+        "node_modules/lodash/_arrayMap.js": {
+          "bytesInOutput": 130
+        },
+        "node_modules/lodash/_baseToString.js": {
+          "bytesInOutput": 278
+        },
+        "node_modules/lodash/toString.js": {
+          "bytesInOutput": 86
+        },
+        "node_modules/lodash/_castPath.js": {
+          "bytesInOutput": 125
+        },
+        "node_modules/lodash/_isIndex.js": {
+          "bytesInOutput": 191
+        },
+        "node_modules/lodash/_toKey.js": {
+          "bytesInOutput": 149
+        },
+        "node_modules/lodash/_baseSet.js": {
+          "bytesInOutput": 370
+        },
+        "node_modules/lodash/set.js": {
+          "bytesInOutput": 93
+        },
+        "node_modules/lodash/last.js": {
+          "bytesInOutput": 98
+        },
+        "node_modules/lodash/_baseGet.js": {
+          "bytesInOutput": 159
+        },
+        "node_modules/lodash/_baseSlice.js": {
+          "bytesInOutput": 186
+        },
+        "node_modules/lodash/_parent.js": {
+          "bytesInOutput": 109
+        },
+        "node_modules/lodash/_baseUnset.js": {
+          "bytesInOutput": 350
+        },
+        "node_modules/lodash/unset.js": {
+          "bytesInOutput": 90
+        },
+        "node_modules/lodash/_stackClear.js": {
+          "bytesInOutput": 94
+        },
+        "node_modules/lodash/_stackDelete.js": {
+          "bytesInOutput": 110
+        },
+        "node_modules/lodash/_stackGet.js": {
+          "bytesInOutput": 78
+        },
+        "node_modules/lodash/_stackHas.js": {
+          "bytesInOutput": 78
+        },
+        "node_modules/lodash/_stackSet.js": {
+          "bytesInOutput": 277
+        },
+        "node_modules/lodash/_Stack.js": {
+          "bytesInOutput": 254
+        },
+        "node_modules/lodash/_arrayEach.js": {
+          "bytesInOutput": 121
+        },
+        "node_modules/lodash/_copyObject.js": {
+          "bytesInOutput": 220
+        },
+        "node_modules/lodash/_baseTimes.js": {
+          "bytesInOutput": 102
+        },
+        "node_modules/lodash/_baseIsArguments.js": {
+          "bytesInOutput": 118
+        },
+        "node_modules/lodash/isArguments.js": {
+          "bytesInOutput": 235
+        },
+        "node_modules/lodash/stubFalse.js": {
+          "bytesInOutput": 58
+        },
+        "node_modules/lodash/isBuffer.js": {
+          "bytesInOutput": 230
+        },
+        "node_modules/lodash/isLength.js": {
+          "bytesInOutput": 121
+        },
+        "node_modules/lodash/_baseIsTypedArray.js": {
+          "bytesInOutput": 854
+        },
+        "node_modules/lodash/_baseUnary.js": {
+          "bytesInOutput": 82
+        },
+        "node_modules/lodash/_nodeUtil.js": {
+          "bytesInOutput": 305
+        },
+        "node_modules/lodash/isTypedArray.js": {
+          "bytesInOutput": 102
+        },
+        "node_modules/lodash/_arrayLikeKeys.js": {
+          "bytesInOutput": 422
+        },
+        "node_modules/lodash/_isPrototype.js": {
+          "bytesInOutput": 150
+        },
+        "node_modules/lodash/_overArg.js": {
+          "bytesInOutput": 87
+        },
+        "node_modules/lodash/_nativeKeys.js": {
+          "bytesInOutput": 73
+        },
+        "node_modules/lodash/_baseKeys.js": {
+          "bytesInOutput": 217
+        },
+        "node_modules/lodash/isArrayLike.js": {
+          "bytesInOutput": 107
+        },
+        "node_modules/lodash/keys.js": {
+          "bytesInOutput": 103
+        },
+        "node_modules/lodash/_baseAssign.js": {
+          "bytesInOutput": 96
+        },
+        "node_modules/lodash/_nativeKeysIn.js": {
+          "bytesInOutput": 112
+        },
+        "node_modules/lodash/_baseKeysIn.js": {
+          "bytesInOutput": 231
+        },
+        "node_modules/lodash/keysIn.js": {
+          "bytesInOutput": 106
+        },
+        "node_modules/lodash/_baseAssignIn.js": {
+          "bytesInOutput": 96
+        },
+        "node_modules/lodash/_cloneBuffer.js": {
+          "bytesInOutput": 320
+        },
+        "node_modules/lodash/_copyArray.js": {
+          "bytesInOutput": 118
+        },
+        "node_modules/lodash/_arrayFilter.js": {
+          "bytesInOutput": 144
+        },
+        "node_modules/lodash/stubArray.js": {
+          "bytesInOutput": 58
+        },
+        "node_modules/lodash/_getSymbols.js": {
+          "bytesInOutput": 231
+        },
+        "node_modules/lodash/_copySymbols.js": {
+          "bytesInOutput": 93
+        },
+        "node_modules/lodash/_arrayPush.js": {
+          "bytesInOutput": 115
+        },
+        "node_modules/lodash/_getPrototype.js": {
+          "bytesInOutput": 83
+        },
+        "node_modules/lodash/_getSymbolsIn.js": {
+          "bytesInOutput": 170
+        },
+        "node_modules/lodash/_copySymbolsIn.js": {
+          "bytesInOutput": 93
+        },
+        "node_modules/lodash/_baseGetAllKeys.js": {
+          "bytesInOutput": 111
+        },
+        "node_modules/lodash/_getAllKeys.js": {
+          "bytesInOutput": 97
+        },
+        "node_modules/lodash/_getAllKeysIn.js": {
+          "bytesInOutput": 97
+        },
+        "node_modules/lodash/_DataView.js": {
+          "bytesInOutput": 76
+        },
+        "node_modules/lodash/_Promise.js": {
+          "bytesInOutput": 75
+        },
+        "node_modules/lodash/_Set.js": {
+          "bytesInOutput": 71
+        },
+        "node_modules/lodash/_WeakMap.js": {
+          "bytesInOutput": 75
+        },
+        "node_modules/lodash/_getTag.js": {
+          "bytesInOutput": 589
+        },
+        "node_modules/lodash/_initCloneArray.js": {
+          "bytesInOutput": 222
+        },
+        "node_modules/lodash/_Uint8Array.js": {
+          "bytesInOutput": 64
+        },
+        "node_modules/lodash/_cloneArrayBuffer.js": {
+          "bytesInOutput": 134
+        },
+        "node_modules/lodash/_cloneDataView.js": {
+          "bytesInOutput": 148
+        },
+        "node_modules/lodash/_cloneRegExp.js": {
+          "bytesInOutput": 142
+        },
+        "node_modules/lodash/_cloneSymbol.js": {
+          "bytesInOutput": 144
+        },
+        "node_modules/lodash/_cloneTypedArray.js": {
+          "bytesInOutput": 144
+        },
+        "node_modules/lodash/_initCloneByTag.js": {
+          "bytesInOutput": 856
+        },
+        "node_modules/lodash/_baseCreate.js": {
+          "bytesInOutput": 209
+        },
+        "node_modules/lodash/_initCloneObject.js": {
+          "bytesInOutput": 139
+        },
+        "node_modules/lodash/_baseIsMap.js": {
+          "bytesInOutput": 112
+        },
+        "node_modules/lodash/isMap.js": {
+          "bytesInOutput": 95
+        },
+        "node_modules/lodash/_baseIsSet.js": {
+          "bytesInOutput": 112
+        },
+        "node_modules/lodash/isSet.js": {
+          "bytesInOutput": 95
+        },
+        "node_modules/lodash/_baseClone.js": {
+          "bytesInOutput": 1651
+        },
+        "node_modules/lodash/cloneDeep.js": {
+          "bytesInOutput": 91
+        },
+        "node_modules/@cloudbase/wx-cloud-client-sdk/lib/wxCloudClientSDK.umd.js": {
+          "bytesInOutput": 65864
+        },
+        "node_modules/text-encoding-shim/index.js": {
+          "bytesInOutput": 1606
+        },
+        "node_modules/@cloudbase/utilities/dist/esm/constants/index.js": {
+          "bytesInOutput": 196
+        },
+        "node_modules/@cloudbase/utilities/dist/esm/constants/common.js": {
+          "bytesInOutput": 230
+        },
+        "node_modules/@cloudbase/utilities/dist/esm/constants/errors.js": {
+          "bytesInOutput": 201
+        },
+        "node_modules/@cloudbase/utilities/dist/esm/adapters/index.js": {
+          "bytesInOutput": 580
+        },
+        "node_modules/@cloudbase/utilities/dist/esm/adapters/platforms/web.js": {
+          "bytesInOutput": 6161
+        },
+        "node_modules/@cloudbase/utilities/dist/esm/libs/util.js": {
+          "bytesInOutput": 4675
+        },
+        "node_modules/@cloudbase/utilities/dist/esm/libs/cache.js": {
+          "bytesInOutput": 5370
+        },
+        "node_modules/@cloudbase/utilities/dist/esm/libs/events.js": {
+          "bytesInOutput": 1845
+        },
+        "node_modules/@cloudbase/utilities/dist/esm/libs/langEvent.js": {
+          "bytesInOutput": 86
+        },
+        "node_modules/@cloudbase/utilities/dist/esm/helpers/index.js": {
+          "bytesInOutput": 47
+        },
+        "node_modules/@cloudbase/utilities/dist/esm/helpers/decorators.js": {
+          "bytesInOutput": 4165
+        },
+        "node_modules/@cloudbase/utilities/dist/esm/libs/abortController.js": {
+          "bytesInOutput": 288
+        },
+        "node_modules/jwt-decode/build/jwt-decode.esm.js": {
+          "bytesInOutput": 597
+        },
+        "node_modules/@cloudbase/app/dist/esm/libs/component.js": {
+          "bytesInOutput": 1972
+        },
+        "node_modules/@cloudbase/adapter-wx_mp/dist/esm/index.js": {
+          "bytesInOutput": 9971
+        },
+        "node_modules/web-streams-polyfill/dist/ponyfill.mjs": {
+          "bytesInOutput": 68779
+        },
+        "node_modules/@cloudbase/adapter-wx_mp/dist/esm/utils.js": {
+          "bytesInOutput": 1618
+        },
+        "node_modules/@cloudbase/app/dist/esm/libs/adapter.js": {
+          "bytesInOutput": 2334
+        },
+        "node_modules/@cloudbase/app/dist/esm/libs/cache.js": {
+          "bytesInOutput": 550
+        },
+        "node_modules/@cloudbase/app/dist/esm/constants/common.js": {
+          "bytesInOutput": 1928
+        },
+        "node_modules/@cloudbase/app/dist/esm/libs/request.js": {
+          "bytesInOutput": 10441
+        },
+        "node_modules/@cloudbase/app/dist/esm/libs/lang.js": {
+          "bytesInOutput": 1542
+        },
+        "node_modules/@cloudbase/app/dist/esm/index.js": {
+          "bytesInOutput": 7575
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/auth/consts.js": {
+          "bytesInOutput": 4587
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/oauth2client/consts.js": {
+          "bytesInOutput": 463
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/utils/uuid.js": {
+          "bytesInOutput": 139
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/oauth2client/oauth2client.js": {
+          "bytesInOutput": 12080
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/utils/function/single-promise.js": {
+          "bytesInOutput": 339
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/utils/base64.js": {
+          "bytesInOutput": 1744
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/utils/mp.js": {
+          "bytesInOutput": 651
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/captcha/captcha-dom.js": {
+          "bytesInOutput": 3560
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/captcha/captcha.js": {
+          "bytesInOutput": 1737
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/auth/apis.js": {
+          "bytesInOutput": 13407
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/utils/urlSearchParams.js": {
+          "bytesInOutput": 802
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/auth/auth-error.js": {
+          "bytesInOutput": 169
+        },
+        "node_modules/@cloudbase/oauth/dist/esm/index.js": {
+          "bytesInOutput": 907
+        },
+        "node_modules/@cloudbase/auth/dist/esm/utilities.js": {
+          "bytesInOutput": 76
+        },
+        "node_modules/@cloudbase/auth/dist/esm/adapter.js": {
+          "bytesInOutput": 5624
+        },
+        "node_modules/@cloudbase/auth/dist/esm/utils.js": {
+          "bytesInOutput": 545
+        },
+        "node_modules/@cloudbase/auth/dist/esm/index.js": {
+          "bytesInOutput": 66278
+        },
+        "node_modules/@cloudbase/cloudrun/dist/esm/index.js": {
+          "bytesInOutput": 3331
+        },
+        "node_modules/@cloudbase/functions/dist/esm/index.js": {
+          "bytesInOutput": 5004
+        },
+        "node_modules/@cloudbase/storage/dist/esm/storage.js": {
+          "bytesInOutput": 17028
+        },
+        "node_modules/@cloudbase/storage/dist/esm/supabase/errors.js": {
+          "bytesInOutput": 1103
+        },
+        "node_modules/@cloudbase/storage/dist/esm/supabase/index.js": {
+          "bytesInOutput": 12125
+        },
+        "node_modules/@cloudbase/storage/dist/esm/index.js": {
+          "bytesInOutput": 823
+        },
+        "node_modules/@cloudbase/realtime/dist/esm/virtual-websocket-client.js": {
+          "bytesInOutput": 19034
+        },
+        "node_modules/@cloudbase/realtime/dist/esm/message.js": {
+          "bytesInOutput": 118
+        },
+        "node_modules/@cloudbase/realtime/dist/esm/listener.js": {
+          "bytesInOutput": 207
+        },
+        "node_modules/@cloudbase/realtime/dist/esm/snapshot.js": {
+          "bytesInOutput": 449
+        },
+        "node_modules/@cloudbase/realtime/dist/esm/error.js": {
+          "bytesInOutput": 2841
+        },
+        "node_modules/@cloudbase/realtime/dist/esm/utils.js": {
+          "bytesInOutput": 94
+        },
+        "node_modules/@cloudbase/realtime/dist/esm/ws-event.js": {
+          "bytesInOutput": 4547
+        },
+        "node_modules/@cloudbase/realtime/dist/esm/common.js": {
+          "bytesInOutput": 109
+        },
+        "node_modules/@cloudbase/realtime/dist/esm/websocket-client.js": {
+          "bytesInOutput": 13240
+        },
+        "node_modules/@cloudbase/realtime/dist/esm/index.js": {
+          "bytesInOutput": 348
+        },
+        "node_modules/@cloudbase/analytics/dist/esm/index.js": {
+          "bytesInOutput": 3505
+        },
+        "node_modules/@cloudbase/model/dist/esm/index.js": {
+          "bytesInOutput": 2948
+        },
+        "node_modules/@mattiasbuelens/web-streams-adapter/dist/web-streams-adapter.mjs": {
+          "bytesInOutput": 8193
+        },
+        "node_modules/@cloudbase/ai/dist/esm/eventsource_parser/parse.js": {
+          "bytesInOutput": 981
+        },
+        "node_modules/@cloudbase/ai/dist/esm/eventsource_parser/index.js": {
+          "bytesInOutput": 0
+        },
+        "node_modules/@cloudbase/ai/dist/esm/utils.js": {
+          "bytesInOutput": 4737
+        },
+        "node_modules/@cloudbase/ai/dist/esm/bot/index.js": {
+          "bytesInOutput": 7666
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/index.js": {
+          "bytesInOutput": 484
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/ZhiPu/index.js": {
+          "bytesInOutput": 3024
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/HunYuan/util.js": {
+          "bytesInOutput": 1096
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/HunYuanBeta/index.js": {
+          "bytesInOutput": 2750
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/HunYuan/index.js": {
+          "bytesInOutput": 2824
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/Ark/index.js": {
+          "bytesInOutput": 2890
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/DashScope/index.js": {
+          "bytesInOutput": 2963
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/Yi/index.js": {
+          "bytesInOutput": 3210
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/Moonshot/index.js": {
+          "bytesInOutput": 2891
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/HunYuanExp/index.js": {
+          "bytesInOutput": 2696
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/HunYuanOpen/index.js": {
+          "bytesInOutput": 2742
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/DeepSeek/index.js": {
+          "bytesInOutput": 2727
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/Default/index.js": {
+          "bytesInOutput": 2653
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/image-model.js": {
+          "bytesInOutput": 2304
+        },
+        "node_modules/@cloudbase/ai/dist/esm/models/model.js": {
+          "bytesInOutput": 10241
+        },
+        "node_modules/@cloudbase/ai/dist/esm/AI.js": {
+          "bytesInOutput": 5405
+        },
+        "node_modules/@cloudbase/ai/dist/esm/index.js": {
+          "bytesInOutput": 3521
+        },
+        "node_modules/@cloudbase/mysql/dist/esm/index.js": {
+          "bytesInOutput": 3198
+        },
+        "node_modules/@cloudbase/apis/dist/esm/callApis.js": {
+          "bytesInOutput": 3872
+        },
+        "node_modules/@cloudbase/apis/dist/esm/index.js": {
+          "bytesInOutput": 310
+        },
+        "node_modules/@cloudbase/database/dist/esm/geo/index.js": {
+          "bytesInOutput": 126
+        },
+        "node_modules/@cloudbase/database/dist/esm/constant.js": {
+          "bytesInOutput": 1125
+        },
+        "node_modules/@cloudbase/database/dist/esm/utils/symbol.js": {
+          "bytesInOutput": 958
+        },
+        "node_modules/@cloudbase/database/dist/esm/helper/symbol.js": {
+          "bytesInOutput": 368
+        },
+        "node_modules/@cloudbase/database/dist/esm/serverDate/index.js": {
+          "bytesInOutput": 316
+        },
+        "node_modules/@cloudbase/database/dist/esm/util.js": {
+          "bytesInOutput": 2176
+        },
+        "node_modules/@cloudbase/database/dist/esm/validate.js": {
+          "bytesInOutput": 948
+        },
+        "node_modules/@cloudbase/database/dist/esm/utils/type.js": {
+          "bytesInOutput": 385
+        },
+        "node_modules/@cloudbase/database/dist/esm/geo/point.js": {
+          "bytesInOutput": 716
+        },
+        "node_modules/@cloudbase/database/dist/esm/geo/lineString.js": {
+          "bytesInOutput": 1497
+        },
+        "node_modules/@cloudbase/database/dist/esm/geo/polygon.js": {
+          "bytesInOutput": 1883
+        },
+        "node_modules/@cloudbase/database/dist/esm/geo/multiPoint.js": {
+          "bytesInOutput": 1363
+        },
+        "node_modules/@cloudbase/database/dist/esm/geo/multiLineString.js": {
+          "bytesInOutput": 1636
+        },
+        "node_modules/@cloudbase/database/dist/esm/geo/multiPolygon.js": {
+          "bytesInOutput": 2029
+        },
+        "node_modules/@cloudbase/database/dist/esm/lib/util.js": {
+          "bytesInOutput": 410
+        },
+        "node_modules/@cloudbase/database/dist/esm/commands/update.js": {
+          "bytesInOutput": 621
+        },
+        "node_modules/@cloudbase/database/dist/esm/commands/logic.js": {
+          "bytesInOutput": 1156
+        },
+        "node_modules/@cloudbase/database/dist/esm/commands/query.js": {
+          "bytesInOutput": 3208
+        },
+        "node_modules/@cloudbase/database/dist/esm/operator-map.js": {
+          "bytesInOutput": 230
+        },
+        "node_modules/@cloudbase/database/dist/esm/serializer/datatype.js": {
+          "bytesInOutput": 1324
+        },
+        "node_modules/@cloudbase/database/dist/esm/serializer/common.js": {
+          "bytesInOutput": 1550
+        },
+        "node_modules/@cloudbase/database/dist/esm/serializer/update.js": {
+          "bytesInOutput": 1592
+        },
+        "node_modules/@cloudbase/database/dist/esm/utils/utils.js": {
+          "bytesInOutput": 317
+        },
+        "node_modules/@cloudbase/database/dist/esm/document.js": {
+          "bytesInOutput": 3176
+        },
+        "node_modules/@cloudbase/database/dist/esm/serializer/query.js": {
+          "bytesInOutput": 2882
+        },
+        "node_modules/@cloudbase/database/dist/esm/query.js": {
+          "bytesInOutput": 4092
+        },
+        "node_modules/bson/lib/bson.mjs": {
+          "bytesInOutput": 57707
+        },
+        "node_modules/@cloudbase/database/dist/esm/aggregate.js": {
+          "bytesInOutput": 3550
+        },
+        "node_modules/@cloudbase/database/dist/esm/collection.js": {
+          "bytesInOutput": 1023
+        },
+        "node_modules/@cloudbase/database/dist/esm/command.js": {
+          "bytesInOutput": 7168
+        },
+        "node_modules/@cloudbase/database/dist/esm/regexp/index.js": {
+          "bytesInOutput": 377
+        },
+        "node_modules/@cloudbase/database/dist/esm/const/code.js": {
+          "bytesInOutput": 606
+        },
+        "node_modules/@cloudbase/database/dist/esm/transaction/document.js": {
+          "bytesInOutput": 4012
+        },
+        "node_modules/@cloudbase/database/dist/esm/transaction/query.js": {
+          "bytesInOutput": 81
+        },
+        "node_modules/@cloudbase/database/dist/esm/transaction/collection.js": {
+          "bytesInOutput": 995
+        },
+        "node_modules/@cloudbase/database/dist/esm/transaction/index.js": {
+          "bytesInOutput": 3815
+        },
+        "node_modules/@cloudbase/database/dist/esm/index.js": {
+          "bytesInOutput": 674
+        },
+        "node_modules/@cloudbase/js-sdk/database/dist/index.esm.js": {
+          "bytesInOutput": 802
+        },
+        "node_modules/@cloudbase/js-sdk/dist/index.esm.js": {
+          "bytesInOutput": 167
+        },
+        "entry.js": {
+          "bytesInOutput": 20
+        }
+      },
+      "bytes": 687082
+    }
+  }
+}

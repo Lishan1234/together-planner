@@ -1,0 +1,1 @@
+{ "navigationBarTitleText": "这一周", "enablePullDownRefresh": true, "usingComponents": { "round-card": "/components/round-card/index" } }

@@ -1,0 +1,34 @@
+<view class="page binding">
+  <view class="eyebrow">一起安排 · 只属于你们两个人</view>
+  <view class="heading">把微信和你的空间连起来</view>
+  <view class="muted">只在第一次使用时绑定。以后用这个微信打开，就能直接看到和网页相同的愿望、回应和日程。</view>
+
+  <view wx:if="{{!configured}}" class="error">{{error || serviceError || '小程序尚未配置云环境，请联系创建者完成配置。'}}</view>
+  <view wx:elif="{{checking}}" class="identity-status">
+    <button class="checking-button" disabled loading>正在确认你的微信身份</button>
+    <view class="caption">已经绑定过的话，会自动进入。</view>
+  </view>
+  <view wx:elif="{{status === 'ready'}}" class="identity-status">
+    <view class="card-title">身份已连接</view>
+    <view class="caption">正在打开你们共同的这一周。</view>
+    <view wx:if="{{error}}" class="error">{{error}}</view>
+    <button wx:if="{{navigationFailed}}" class="primary" bindtap="retry">进入这一周</button>
+  </view>
+  <block wx:else>
+    <view class="binding-steps">
+      <view class="binding-step"><text class="step-number">1</text><text>在电脑网页中登录你自己的账号</text></view>
+      <view class="binding-step"><text class="step-number">2</text><text>生成“小程序一次性绑定码”并复制到这里</text></view>
+    </view>
+    <view class="form">
+      <label class="field">
+        <text class="field-label">你的绑定码</text>
+        <input disabled="{{busy}}" value="{{code}}" maxlength="100" bindinput="codeInput" placeholder="粘贴网页生成的绑定码" confirm-type="done" bindconfirm="bindAccount" adjust-position />
+      </label>
+      <view wx:if="{{error || serviceError}}" class="error">{{error || serviceError}}</view>
+      <button class="primary" disabled="{{busy}}" loading="{{submitting}}" bindtap="bindAccount">{{submitting ? '正在连接' : '连接我的身份'}}</button>
+      <view class="caption binding-note">绑定码 10 分钟内有效，只能使用一次。请使用你自己账号生成的码。</view>
+    </view>
+    <button disabled="{{busy}}" class="quiet" bindtap="retry">已绑定？重新检查身份</button>
+  </block>
+  <view class="caption binding-footer">这里只连接已有的双人空间，不会创建新账号。</view>
+</view>

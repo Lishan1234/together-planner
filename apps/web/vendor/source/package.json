@@ -1,0 +1,11 @@
+{
+  "name": "together-planner-cloudbase-vendor-build",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "@cloudbase/js-sdk": "3.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

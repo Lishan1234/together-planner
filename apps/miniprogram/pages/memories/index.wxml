@@ -1,0 +1,30 @@
+<view class="page">
+  <view class="row page-heading"><view><view class="eyebrow">一直以来 · 做过的</view><view class="heading">做过的日子</view></view><button disabled="{{busy}}" wx:if="{{status === 'ready'}}" class="primary" bindtap="newMemory">＋ 补记</button></view>
+  <view class="muted">哪天，和谁，做了什么。留住真正发生过的事。</view>
+  <view wx:if="{{status === 'loading'}}" class="loading">正在读取记事…</view>
+  <view wx:if="{{pendingSave}}" class="error">有一项{{pendingSave.label}}没有得到保存确认。<button disabled="{{busy}}" loading="{{busy}}" bindtap="retryPending">核对上次保存</button></view>
+  <view wx:if="{{error}}" class="error">{{error}}<button disabled="{{busy}}" wx:if="{{status !== 'setup'}}" class="quiet" bindtap="retry">刷新重试</button></view>
+  <block wx:if="{{status === 'ready'}}">
+    <view class="notebook-intro"><text>我们的生活记事本</text><text class="caption">{{totalCount}} 件小事</text></view>
+    <view wx:if="{{!memories.length}}" class="empty notebook-empty"><view class="empty-title">第一件值得记下的小事</view><view>一顿饭，一次散步，或者一个普通的好日子。</view><button class="quiet" disabled="{{busy}}" bindtap="newMemory">补记一件事 →</button></view>
+    <view class="notebook"><block wx:for="{{memories}}" wx:key="id"><view wx:if="{{item.showDate}}" class="notebook-date">{{item.dateLabel}}</view><view class="memory-entry"><view class="memory-dot"></view><view class="caption">{{item.start}} · {{item.participantLabel}}</view><view class="card-title">{{item.title}}</view><view wx:if="{{item.note}}" class="card-note">{{item.note}}</view></view></block></view>
+    <view wx:if="{{pageCount > 1}}" class="row pagination"><button class="quiet" disabled="{{!pageIndex}}" data-step="-1" bindtap="changePage">上一页</button><text class="caption">{{pageIndex + 1}} / {{pageCount}}</text><button class="quiet" disabled="{{pageIndex + 1 >= pageCount}}" data-step="1" bindtap="changePage">下一页</button></view>
+    <view class="caption page-footnote">记事独立保存，日程不会自动变成已经做过的事。</view>
+  </block>
+  <view wx:if="{{localError && !formOpen}}" class="error">{{localError}}</view>
+</view>
+<view wx:if="{{formOpen}}" class="sheet-mask" catchtap="backdropForm" catchtouchmove="stopSheetTouch"></view>
+<view wx:if="{{formOpen}}" class="sheet" catchtap="stopSheetTouch" catchtouchmove="stopSheetTouch">
+  <view class="sheet-handle"></view>
+  <view class="sheet-heading"><view><view class="eyebrow">已经发生的事</view><view class="sheet-title">补记一件事</view></view><button disabled="{{busy}}" class="sheet-close quiet" bindtap="closeForm" aria-label="关闭记事输入">×</button></view>
+  <scroll-view scroll-y class="sheet-body" enhanced show-scrollbar="{{false}}">
+    <label class="field"><text class="field-label">做了什么</text><input disabled="{{busy}}" value="{{draft.title}}" maxlength="120" cursor-spacing="80" data-field="title" bindinput="draftInput" placeholder="比如，沿着江边散了步" /></label>
+    <view class="form-times"><view class="field"><text class="field-label">哪一天</text><picker disabled="{{busy}}" mode="date" value="{{draft.date}}" start="1900-01-01" end="{{today}}" data-field="date" bindchange="draftInput"><view class="picker-value">{{draft.date}}</view></picker></view><view class="field"><text class="field-label">几点</text><picker disabled="{{busy}}" mode="time" value="{{draft.start}}" data-field="start" bindchange="draftInput"><view class="picker-value">{{draft.start}}</view></picker></view></view>
+    <view class="field"><text class="field-label">和谁一起</text><picker disabled="{{busy}}" range="{{participants}}" value="{{participantIndex}}" bindchange="participantsChange"><view class="picker-value">{{participants[participantIndex]}}</view></picker></view>
+    <label class="field"><text class="field-label">留一句话</text><textarea disabled="{{busy}}" fixed value="{{draft.note}}" maxlength="2000" cursor-spacing="80" data-field="note" bindinput="draftInput" placeholder="想记住的细节，选填" /></label>
+    <view wx:if="{{localError}}" class="error">{{localError}}</view>
+    <view wx:if="{{pendingSave}}" class="error">上次保存还需要核对，内容会保留。<button disabled="{{busy}}" loading="{{busy}}" bindtap="retryPending">核对上次保存</button></view>
+    <button class="primary sheet-save" disabled="{{busy || !!pendingSave}}" loading="{{busy}}" bindtap="saveMemory">记下来</button>
+    <view class="caption sheet-note">关闭后草稿会留在这里，可以稍后继续。</view>
+  </scroll-view>
+</view>

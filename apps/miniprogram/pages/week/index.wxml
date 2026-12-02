@@ -1,0 +1,101 @@
+<view class="page week-page">
+  <view class="row"><view class="eyebrow">两个人的空间</view><button class="quiet release-shortcut" bindtap="openNotifications">对方动态{{activityUnread ? ' · ' + activityUnread : ''}}</button><button class="quiet release-shortcut" bindtap="openReleases">更新日志 · 1.0.1</button></view>
+  <view class="heading">这一周怎么过</view>
+  <view class="caption">把想做的事，慢慢放进共同的时间里。</view>
+  <view wx:if="{{status === 'loading'}}" class="loading">正在读取共同空间…</view>
+  <view wx:if="{{pendingSave}}" class="error">有一项{{pendingSave.label}}还没得到保存确认。<button disabled="{{busy}}" loading="{{busy}}" bindtap="retryPending">核对上次保存</button></view>
+  <view wx:if="{{error}}" class="error">{{error}}<button disabled="{{busy}}" wx:if="{{status !== 'setup'}}" class="quiet" bindtap="retry">刷新重试</button></view>
+  <block wx:if="{{status === 'ready'}}">
+    <view class="week-controls">
+      <button class="week-arrow" disabled="{{busy}}" bindtap="previousWeek" aria-label="上一周">‹</button>
+      <picker disabled="{{busy}}" mode="date" value="{{week}}" start="1900-01-01" end="2199-12-31" bindchange="chooseWeek"><view class="week-label">{{weekLabel}} <text class="week-caret">⌄</text></view></picker>
+      <button class="week-arrow" disabled="{{busy}}" bindtap="nextWeek" aria-label="下一周">›</button>
+    </view>
+    <view class="week-shortcuts"><button disabled="{{busy}}" class="quiet" bindtap="currentWeek">回到本周</button><text class="caption">点日期范围，选任意一周</text></view>
+    <view class="week-tabs" aria-role="tablist">
+      <button class="week-tab {{activeTab === 'schedule' ? 'active' : ''}}" aria-role="tab" aria-selected="{{activeTab === 'schedule'}}" disabled="{{busy}}" data-tab="schedule" bindtap="selectTab">日程</button>
+      <button class="week-tab {{activeTab === 'discussion' ? 'active' : ''}}" aria-role="tab" aria-selected="{{activeTab === 'discussion'}}" disabled="{{busy}}" data-tab="discussion" bindtap="selectTab">本周商量 <text wx:if="{{responseCount}}" class="response-count">待回应 {{responseCount}}</text></button>
+    </view>
+    <view wx:if="{{activeTab === 'schedule'}}" class="schedule-panel">
+      <view id="calendar-day" class="calendar-view">
+      <view class="calendar-toolbar"><view><view class="calendar-title">{{calendarMode === 'week' ? '全周日程' : '单日日程'}}</view><view wx:if="{{calendarMode === 'week'}}" class="caption">{{weekSummary}}</view></view><view class="calendar-mode" aria-role="tablist"><button class="{{calendarMode === 'week' ? 'selected' : ''}}" aria-role="tab" aria-selected="{{calendarMode === 'week'}}" disabled="{{busy}}" data-mode="week" bindtap="selectCalendarMode">全周</button><button class="{{calendarMode === 'day' ? 'selected' : ''}}" aria-role="tab" aria-selected="{{calendarMode === 'day'}}" disabled="{{busy}}" data-mode="day" bindtap="selectCalendarMode">单日</button></view></view>
+      <view wx:if="{{calendarMode === 'week'}}" class="week-overview">
+        <view class="legend"><view wx:for="{{legend}}" wx:key="label"><text class="legend-mark {{item.className}}"></text>{{item.label}}</view></view>
+        <view wx:if="{{selectedSource}}" class="pick-hint"><view><view class="pick-title">安排「{{selectedSource.title}}」</view><view class="caption">在对应日期点选开始时间。</view></view><button disabled="{{busy}}" class="quiet" bindtap="cancelPick">取消</button></view>
+        <view wx:else class="calendar-help">七天放在一起看。点时间块看详情，点空白处记安排。</view>
+        <view class="weekly-board">
+          <view class="weekly-header"><view class="weekly-gutter">时间</view><button wx:for="{{weekTimeline.days}}" wx:for-item="day" wx:key="date" class="weekly-date {{day.selected ? 'selected' : ''}}" disabled="{{busy}}" data-date="{{day.date}}" bindtap="showDay" aria-label="查看{{day.date}} {{day.weekday}}单日日程"><text>{{day.weekday}}</text><text class="weekly-date-number">{{day.short}}</text><text class="weekly-day-kind">{{day.work ? '工作' : '休息'}}</text></button></view>
+          <view class="weekly-grid" style="height:{{weekTimeline.height}}px">
+            <view class="weekly-axis"><block wx:for="{{weekTimeline.slots}}" wx:for-item="slot" wx:key="time"><text wx:if="{{slot.hour}}" class="weekly-hour" style="top:{{slot.top}}px">{{slot.time}}</text></block></view>
+            <view class="weekly-columns"><view wx:for="{{weekTimeline.days}}" wx:for-item="day" wx:key="date" class="weekly-day">
+              <view wx:if="{{day.work}}" class="work-band" style="top:{{weekTimeline.workTop}}px;height:{{weekTimeline.workHeight}}px"></view>
+              <view wx:for="{{weekTimeline.slots}}" wx:for-item="slot" wx:key="time" class="weekly-slot {{slot.hour ? 'hour' : ''}}" style="top:{{slot.top}}px" data-date="{{day.date}}" data-minute="{{slot.minute}}" bindtap="tapSlot" aria-role="button" aria-label="{{day.date}} {{slot.time}} 开始安排"></view>
+              <view wx:for="{{day.events}}" wx:for-item="event" wx:key="key" class="weekly-event {{event.className}}" style="top:{{event.top}}px;height:{{event.height}}px;left:{{event.left}}%;width:calc({{event.width}}% - 2px)" data-key="{{event.key}}" data-date="{{event.date}}" bindtap="showEvent" aria-role="button" aria-label="{{event.date}} {{event.title}} {{event.start}}至{{event.end}} {{event.subtitle}}"><view class="weekly-event-title">{{event.title}}</view><view wx:if="{{event.height > 40}}" class="weekly-event-time">{{event.start}}</view></view>
+            </view></view>
+          </view>
+        </view>
+        <view class="caption weekly-footnote">工作日 9:00–21:00 灰底仍可安排。点上方日期可展开单日。</view>
+      </view>
+      <view wx:else class="day-panel">
+      <view class="day-strip"><button disabled="{{busy}}" wx:for="{{days}}" wx:key="date" class="day {{item.selected ? 'selected' : ''}}" aria-label="{{item.date}} {{item.weekday}} {{item.work ? '工作日' : '休息日'}}" aria-pressed="{{item.selected}}" data-date="{{item.date}}" bindtap="selectDay"><text>{{item.weekday}}</text><text class="day-number">{{item.short}}</text><text class="day-kind">{{item.work ? '工作' : '休息'}}</text></button></view>
+      <view class="day-heading"><view><view class="day-title">{{dayLabel}}</view><view class="caption">{{daySummary}}</view></view><button class="workday-toggle" disabled="{{busy || !!pendingSave}}" bindtap="toggleWorkday">{{isWorkday ? '工作日' : '休息日'}} ⟳</button></view>
+      <view class="legend"><view wx:for="{{legend}}" wx:key="label"><text class="legend-mark {{item.className}}"></text>{{item.label}}</view></view>
+      <view wx:if="{{isWorkday}}" class="calendar-help">9:00–21:00 灰底为工作时段，仍然可以安排事情。</view>
+      <view wx:if="{{selectedSource}}" class="pick-hint"><view><view class="pick-title">安排「{{selectedSource.title}}」</view><view class="caption">点选下面的开始时间，再调整时长。</view></view><button disabled="{{busy}}" class="quiet" bindtap="cancelPick">取消</button></view>
+      <view wx:else class="calendar-tip"><text>点空白时间，记下我的安排</text><button disabled="{{busy}}" class="quiet" bindtap="addPersonal">＋ 新建</button></view>
+      <view id="day-timeline" class="timeline" style="height:{{timeline.height}}px">
+        <view wx:if="{{isWorkday}}" class="work-band" style="top:{{timeline.workTop}}px;height:{{timeline.workHeight}}px"></view>
+        <view wx:for="{{timeline.slots}}" wx:key="time" class="time-slot {{item.hour ? 'hour' : ''}}" style="top:{{item.top}}px" data-date="{{selectedDay}}" data-minute="{{item.minute}}" bindtap="tapSlot" aria-label="{{item.time}} 开始安排"><text wx:if="{{item.hour}}" class="hour-label">{{item.time}}</text></view>
+        <view class="events-layer"><view wx:for="{{timeline.events}}" wx:key="key" class="cal-event {{item.className}}" style="top:{{item.top}}px;height:{{item.height}}px;left:{{item.left}}%;width:calc({{item.width}}% - 4px)" data-key="{{item.key}}" data-date="{{item.date}}" bindtap="showEvent" aria-role="button" aria-label="{{item.title}} {{item.start}}至{{item.end}} {{item.subtitle}}"><view class="event-title">{{item.title}}</view><view class="event-time">{{item.start}}–{{item.end}}</view><view wx:if="{{item.height > 65}}" class="event-subtitle">{{item.subtitle}}</view></view></view>
+      </view>
+      <view class="caption timeline-footer">点时间块查看详情或回应提议。</view>
+      </view>
+      </view>
+    </view>
+    <view wx:else class="discussion-panel">
+      <view class="discussion-intro">这里只放这一周拿出来商量的事。长期想做的，留在愿望清单里。</view>
+      <view class="section-title">待我回应 <text class="count">{{groups.mine.length}}</text></view>
+      <round-card wx:for="{{groups.mine}}" wx:key="id" item="{{item}}" busy="{{busy || !!pendingSave}}" bind:action="onTaskAction" />
+      <view wx:if="{{!groups.mine.length}}" class="handled-note">暂时没有等你回应的事。</view>
+      <button wx:if="{{groups.waiting.length}}" class="fold" aria-expanded="{{waitingOpen}}" bindtap="toggleWaiting"><text>等对方回应 <text class="count">{{groups.waiting.length}}</text></text><text>{{waitingOpen ? '收起 −' : '展开 ＋'}}</text></button>
+      <block wx:if="{{waitingOpen}}"><round-card wx:for="{{groups.waiting}}" wx:key="id" item="{{item}}" busy="{{busy || !!pendingSave}}" bind:action="onTaskAction" /></block>
+      <view wx:if="{{!groups.mine.length && !groups.ready.length && !groups.waiting.length && !groups.undecided.length && !groups.deferred.length}}" class="empty">这一周还没有待商量的事。可以从愿望清单里挑一件，也可以先看看日程里的约定。</view>
+      <button disabled="{{busy}}" class="library-link" bindtap="openWishes">从愿望清单里挑一件 →</button>
+    </view>
+    <view wx:if="{{refreshing}}" class="busy">正在同步…</view>
+  </block>
+  <view wx:if="{{localError && !form && !detail}}" class="error">{{localError}}</view>
+</view>
+<view wx:if="{{form || detail}}" class="sheet-mask" bindtap="closeSheet" catchtouchmove="stopSheetTouch"></view>
+<view wx:if="{{form}}" class="sheet schedule-sheet">
+  <view class="sheet-handle"></view>
+  <view class="row sheet-heading"><view class="form-title">{{form.kind === 'time' ? '编辑共同日程' : form.id ? '调整我的安排' : '安排一件事'}}</view><button disabled="{{busy}}" class="quiet sheet-close" aria-label="关闭日程输入" bindtap="closeForm">×</button></view>
+  <scroll-view scroll-y="{{true}}" class="sheet-body">
+  <view wx:if="{{form.kind === 'personal' && !form.id}}" class="field"><text class="field-label">参与人</text><view class="actions"><button disabled="{{busy}}" class="{{form.participants !== 'both' ? 'primary' : 'quiet'}}" data-value="personal" bindtap="selectParticipants">仅自己</button><button disabled="{{busy}}" class="{{form.participants === 'both' ? 'primary' : 'quiet'}}" data-value="both" bindtap="selectParticipants">两个人</button></view><picker wx:if="{{offerWishes.length}}" disabled="{{busy}}" range="{{offerWishTitles}}" bindchange="chooseWish"><view class="picker-value">从愿望清单选择 ⌄</view></picker></view>
+  <view wx:if="{{form.kind === 'time' && !form.editContent}}" class="sheet-task-title">{{form.title}}</view>
+  <label wx:else class="field"><text class="field-label">做什么</text><input value="{{form.title}}" maxlength="120" disabled="{{busy}}" data-field="title" bindinput="formInput" placeholder="添加安排标题" adjust-position="{{true}}" cursor-spacing="80" /></label>
+  <view class="field"><text class="field-label">日期</text><picker disabled="{{busy}}" mode="date" value="{{form.date}}" start="{{week}}" end="{{days[6].date}}" data-field="date" bindchange="formInput"><view class="picker-value">{{form.date}} <text class="picker-caret">⌄</text></view></picker></view>
+  <label wx:if="{{form.editContent}}" class="field"><text class="field-label">备注</text><textarea disabled="{{busy}}" value="{{form.note}}" data-field="note" bindinput="formInput" maxlength="2000" /></label>
+  <view class="form-times"><view class="field"><text class="field-label">开始</text><picker disabled="{{busy}}" mode="time" value="{{form.start}}" data-field="start" bindchange="formInput"><view class="picker-value">{{form.start}} <text class="picker-caret">⌄</text></view></picker></view><view class="field"><text class="field-label">结束</text><picker disabled="{{busy}}" mode="time" value="{{form.end}}" data-field="end" bindchange="formInput"><view class="picker-value">{{form.end}} <text class="picker-caret">⌄</text></view></picker></view></view>
+  <view wx:if="{{form.kind === 'time'}}" class="caption sheet-hint">{{form.confirmed ? '已确认共同日程改时间直接生效，仅通知对方，无需再次确认。' : '邀请尚未确认，改时间后仍需对方确认。'}}改名称、备注直接保存。</view>
+  <view wx:else class="caption sheet-hint">{{form.participants === 'both' ? '提出方默认同意，对方一次确认事项与时间。' : '个人日程直接保存，对方可见但不通知。'}}</view>
+  <view wx:if="{{form.hint}}" class="caption sheet-hint">{{form.hint}}</view>
+  <view wx:if="{{pendingSave}}" class="error">上次保存结果还未确认，请先核对。<button disabled="{{busy}}" loading="{{busy}}" bindtap="retryPending">核对上次保存</button></view>
+  <view wx:if="{{localError}}" class="error">{{localError}}</view>
+  </scroll-view>
+  <button class="primary" disabled="{{busy || !!pendingSave}}" loading="{{busy}}" bindtap="saveForm">{{form.kind === 'time' ? '保存修改' : form.participants === 'both' ? '提出共同安排' : '保存我的安排'}}</button>
+</view>
+<view wx:if="{{detail && !form}}" class="sheet schedule-sheet detail-sheet">
+  <view class="sheet-handle"></view>
+  <view class="row sheet-heading"><view class="form-title">日程详情</view><button disabled="{{busy}}" class="quiet sheet-close" aria-label="关闭日程详情" bindtap="closeDetail">×</button></view>
+  <scroll-view scroll-y="{{true}}" class="sheet-body">
+  <view class="sheet-task-title">{{detail.title}}</view>
+  <view class="detail-time">{{detail.date}} <text>{{detail.start}}–{{detail.end}}</text></view>
+  <view class="detail-status {{detail.className}}">{{detail.subtitle}}</view>
+  <view class="actions detail-actions"><button disabled="{{busy || !!pendingSave}}" wx:if="{{detail.canMove}}" bindtap="movePersonal">调整我的时间</button><button disabled="{{busy || !!pendingSave}}" wx:if="{{detail.canPick && detail.type !== 'personal'}}" bindtap="changeTime">调整时间</button><button wx:if="{{detail.canConfirm}}" class="primary" disabled="{{busy || !!pendingSave}}" bindtap="confirmDetail">确认安排</button><button wx:if="{{detail.canWithdraw}}" class="quiet" disabled="{{busy || !!pendingSave}}" bindtap="withdrawDetail">{{detail.canConfirm ? '这次不安排' : '撤回提议'}}</button></view>
+  <view wx:if="{{detail.type !== 'personal'}}"><button class="quiet" bindtap="openWishDetail">愿望详情与历史 →</button></view>
+  <view class="actions"><button disabled="{{busy || !!pendingSave}}" wx:if="{{detail.canMove || detail.canPick}}" bindtap="editDetail">编辑日程</button><button disabled="{{busy || !!pendingSave}}" wx:if="{{detail.canMove || detail.canPick}}" class="quiet" bindtap="deleteDetail">{{detail.type === 'personal' ? '删除日程' : '取消日程，留待以后'}}</button></view>
+  <view wx:if="{{pendingSave}}" class="error">上次保存结果还未确认，请先核对。<button disabled="{{busy}}" loading="{{busy}}" bindtap="retryPending">核对上次保存</button></view>
+  <view wx:if="{{localError}}" class="error">{{localError}}</view>
+  </scroll-view>
+</view>

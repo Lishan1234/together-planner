@@ -1,0 +1,20 @@
+<view class="page">
+  <view class="heading">需求池</view>
+  <view class="muted">关于一起安排的想法，随手记在这里。</view>
+  <view wx:if="{{status === 'loading'}}" class="loading">正在读取需求…</view>
+  <view wx:if="{{error}}" class="error">{{error}}<button wx:if="{{status !== 'setup'}}" disabled="{{busy}}" class="quiet" bindtap="retry">刷新重试</button></view>
+  <view wx:if="{{pendingSave}}" class="error">有一项{{pendingSave.label}}还需核对。<button disabled="{{busy}}" loading="{{busy}}" bindtap="retryPending">核对上次保存</button></view>
+  <block wx:if="{{status === 'ready'}}">
+    <view class="form requirement-form">
+      <label class="field"><text class="field-label">一句话或一段想法</text><textarea disabled="{{busy}}" value="{{draft}}" maxlength="2000" cursor-spacing="80" adjust-position="{{true}}" bindinput="draftInput" placeholder="希望一起安排可以…" /></label>
+      <view wx:if="{{localError}}" class="error">{{localError}}</view>
+      <button class="primary" disabled="{{busy || pendingSave}}" loading="{{busy}}" bindtap="collectRequirement">收集需求</button>
+    </view>
+    <view wx:if="{{!requirements.length}}" class="empty">还没有需求，有想法时随手记一句。</view>
+    <view wx:for="{{requirements}}" wx:key="id" class="card requirement-card">
+      <view class="requirement-content">{{item.content}}</view>
+      <view class="caption requirement-meta">{{item.person}} · {{item.timeText}}</view>
+    </view>
+    <view wx:if="{{pageCount > 1}}" class="row pagination"><button class="quiet" disabled="{{busy || !pageIndex}}" data-step="-1" bindtap="changePage">上一页</button><text class="caption">{{pageIndex + 1}} / {{pageCount}}</text><button class="quiet" disabled="{{busy || pageIndex + 1 >= pageCount}}" data-step="1" bindtap="changePage">下一页</button></view>
+  </block>
+</view>

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+deployment.local/
+.env
+.env.*
+!.env.example
+*.log
+config.local.js
+project.private.config.json
+.DS_Store
+outputs/
+/apps/desktop/windows/bin/
+/apps/desktop/windows/obj/
